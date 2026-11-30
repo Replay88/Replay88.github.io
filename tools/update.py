@@ -64,7 +64,7 @@ def game_type(sid, g):
     return "Regular"
 PARSER = 3  # bump when the box-score parser changes so cached games get re-read
 # The site's public address (custom domain goes here once it points at GitHub Pages).
-SITE = "replay88.github.io"
+SITE = "fslstats.com"
 BASE = "https://" + SITE + "/"
 
 

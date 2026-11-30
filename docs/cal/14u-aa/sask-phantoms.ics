@@ -11,7 +11,7 @@ DTSTART:20260918T214500Z
 DTEND:20260918T231500Z
 SUMMARY:14U AA: Bow Valley Nationals 1 – Sask Phantoms 3 (Final)
 LOCATION:East Calgary Twin Arena Red
-DESCRIPTION:FSL 14U AA game #195. Stats: https://replay88.github.io/14u-aa/games/2008405/
+DESCRIPTION:FSL 14U AA game #195. Stats: https://fslstats.com/14u-aa/games/2008405/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2008413@fslstats
@@ -20,7 +20,7 @@ DTSTART:20260919T140000Z
 DTEND:20260919T153000Z
 SUMMARY:14U AA: Sask Phantoms 1 – Calgary Glaciers 5 (Final)
 LOCATION:East Calgary Twin Arena Red
-DESCRIPTION:FSL 14U AA game #213. Stats: https://replay88.github.io/14u-aa/games/2008413/
+DESCRIPTION:FSL 14U AA game #213. Stats: https://fslstats.com/14u-aa/games/2008413/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2008420@fslstats
@@ -29,7 +29,7 @@ DTSTART:20260919T184500Z
 DTEND:20260919T201500Z
 SUMMARY:14U AA: Sask Phantoms 5 – Bow Valley Nationals 3 (Final)
 LOCATION:East Calgary Twin Arena Red
-DESCRIPTION:FSL 14U AA game #196. Stats: https://replay88.github.io/14u-aa/games/2008420/
+DESCRIPTION:FSL 14U AA game #196. Stats: https://fslstats.com/14u-aa/games/2008420/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2008433@fslstats
@@ -38,7 +38,7 @@ DTSTART:20260920T163000Z
 DTEND:20260920T180000Z
 SUMMARY:14U AA: Langley Leafs 2 – Sask Phantoms 3 (Final)
 LOCATION:East Calgary Twin Arena Red
-DESCRIPTION:FSL 14U AA game #229. Stats: https://replay88.github.io/14u-aa/games/2008433/
+DESCRIPTION:FSL 14U AA game #229. Stats: https://fslstats.com/14u-aa/games/2008433/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2008439@fslstats
@@ -47,7 +47,7 @@ DTSTART:20260925T161500Z
 DTEND:20260925T174500Z
 SUMMARY:14U AA: Sask Phantoms 2 – Vancouver Aeros 7 (Final)
 LOCATION:The Rinks at Summit Centre West Rink
-DESCRIPTION:FSL 14U AA game #254. Stats: https://replay88.github.io/14u-aa/games/2008439/
+DESCRIPTION:FSL 14U AA game #254. Stats: https://fslstats.com/14u-aa/games/2008439/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2008444@fslstats
@@ -56,7 +56,7 @@ DTSTART:20260925T211500Z
 DTEND:20260925T224500Z
 SUMMARY:14U AA: Langley Leafs 6 – Sask Phantoms 5 (Final)
 LOCATION:The Rinks at Summit Centre West Rink
-DESCRIPTION:FSL 14U AA game #227. Stats: https://replay88.github.io/14u-aa/games/2008444/
+DESCRIPTION:FSL 14U AA game #227. Stats: https://fslstats.com/14u-aa/games/2008444/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2008457@fslstats
@@ -65,7 +65,7 @@ DTSTART:20260926T184500Z
 DTEND:20260926T201500Z
 SUMMARY:14U AA: Sask Phantoms 2 – Langley Leafs 3 (Final)
 LOCATION:The Rinks at Summit Centre West Rink
-DESCRIPTION:FSL 14U AA game #228. Stats: https://replay88.github.io/14u-aa/games/2008457/
+DESCRIPTION:FSL 14U AA game #228. Stats: https://fslstats.com/14u-aa/games/2008457/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2008471@fslstats
@@ -74,7 +74,7 @@ DTSTART:20260927T163000Z
 DTEND:20260927T180000Z
 SUMMARY:14U AA: Vancouver Aeros 7 – Sask Phantoms 1 (Final)
 LOCATION:The Rinks at Summit Centre West Rink
-DESCRIPTION:FSL 14U AA game #253. Stats: https://replay88.github.io/14u-aa/games/2008471/
+DESCRIPTION:FSL 14U AA game #253. Stats: https://fslstats.com/14u-aa/games/2008471/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018032@fslstats
@@ -83,7 +83,7 @@ DTSTART:20261009T200000Z
 DTEND:20261009T213000Z
 SUMMARY:14U AA: Sask Phantoms 4 – Bow Valley Nationals 2 (Final)
 LOCATION:Seven Oaks Arena - Blue
-DESCRIPTION:FSL 14U AA game #192. Stats: https://replay88.github.io/14u-aa/games/2018032/
+DESCRIPTION:FSL 14U AA game #192. Stats: https://fslstats.com/14u-aa/games/2018032/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018039@fslstats
@@ -92,7 +92,7 @@ DTSTART:20261010T014500Z
 DTEND:20261010T031500Z
 SUMMARY:14U AA: Angels Pro Hockey 3 – Sask Phantoms 2 (Final)
 LOCATION:Seven Oaks Arena - Blue
-DESCRIPTION:FSL 14U AA game #172. Stats: https://replay88.github.io/14u-aa/games/2018039/
+DESCRIPTION:FSL 14U AA game #172. Stats: https://fslstats.com/14u-aa/games/2018039/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018046@fslstats
@@ -101,7 +101,7 @@ DTSTART:20261010T163000Z
 DTEND:20261010T180000Z
 SUMMARY:14U AA: Sask Phantoms 0 – Manitoba Mavericks 5 (Final)
 LOCATION:Seven Oaks Arena - Blue
-DESCRIPTION:FSL 14U AA game #205. Stats: https://replay88.github.io/14u-aa/games/2018046/
+DESCRIPTION:FSL 14U AA game #205. Stats: https://fslstats.com/14u-aa/games/2018046/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018053@fslstats
@@ -110,7 +110,7 @@ DTSTART:20261010T210000Z
 DTEND:20261010T223000Z
 SUMMARY:14U AA: Sask Phantoms 2 – Calgary Glaciers 3 (Final)
 LOCATION:Seven Oaks Arena - Blue
-DESCRIPTION:FSL 14U AA game #211. Stats: https://replay88.github.io/14u-aa/games/2018053/
+DESCRIPTION:FSL 14U AA game #211. Stats: https://fslstats.com/14u-aa/games/2018053/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018065@fslstats
@@ -119,7 +119,7 @@ DTSTART:20261011T150000Z
 DTEND:20261011T163000Z
 SUMMARY:14U AA: Bow Valley Nationals 1 – Sask Phantoms 4 (Final)
 LOCATION:Seven Oaks Arena - Blue
-DESCRIPTION:FSL 14U AA game #169. Stats: https://replay88.github.io/14u-aa/games/2018065/
+DESCRIPTION:FSL 14U AA game #169. Stats: https://fslstats.com/14u-aa/games/2018065/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018672@fslstats
@@ -128,7 +128,7 @@ DTSTART:20261106T211500Z
 DTEND:20261106T224500Z
 SUMMARY:14U AA: Bow Valley Nationals 2 – Sask Phantoms 4 (Final)
 LOCATION:Aberdeen Recreation Complex
-DESCRIPTION:FSL 14U AA game #194. Stats: https://replay88.github.io/14u-aa/games/2018672/
+DESCRIPTION:FSL 14U AA game #194. Stats: https://fslstats.com/14u-aa/games/2018672/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018678@fslstats
@@ -137,7 +137,7 @@ DTSTART:20261107T020000Z
 DTEND:20261107T033000Z
 SUMMARY:14U AA: Manitoba Mavericks 9 – Sask Phantoms 0 (Final)
 LOCATION:Aberdeen Recreation Complex
-DESCRIPTION:FSL 14U AA game #244. Stats: https://replay88.github.io/14u-aa/games/2018678/
+DESCRIPTION:FSL 14U AA game #244. Stats: https://fslstats.com/14u-aa/games/2018678/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018691@fslstats
@@ -146,7 +146,7 @@ DTSTART:20261107T203000Z
 DTEND:20261107T220000Z
 SUMMARY:14U AA: Sask Phantoms 0 – Bow Valley Nationals 3 (Final)
 LOCATION:Aberdeen Recreation Complex
-DESCRIPTION:FSL 14U AA game #193. Stats: https://replay88.github.io/14u-aa/games/2018691/
+DESCRIPTION:FSL 14U AA game #193. Stats: https://fslstats.com/14u-aa/games/2018691/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018698@fslstats
@@ -155,7 +155,7 @@ DTSTART:20261108T013000Z
 DTEND:20261108T030000Z
 SUMMARY:14U AA: Sask Phantoms 1 – Manitoba Mavericks 5 (Final)
 LOCATION:Aberdeen Recreation Complex
-DESCRIPTION:FSL 14U AA game #242. Stats: https://replay88.github.io/14u-aa/games/2018698/
+DESCRIPTION:FSL 14U AA game #242. Stats: https://fslstats.com/14u-aa/games/2018698/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018752@fslstats
@@ -164,7 +164,7 @@ DTSTART:20261113T181500Z
 DTEND:20261113T194500Z
 SUMMARY:14U AA: Sask Phantoms 3 – Manitoba Mavericks 6 (Final)
 LOCATION:7 Chiefs Sportsplex & Jim Starlight Centre (2)
-DESCRIPTION:FSL 14U AA game #239. Stats: https://replay88.github.io/14u-aa/games/2018752/
+DESCRIPTION:FSL 14U AA game #239. Stats: https://fslstats.com/14u-aa/games/2018752/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018716@fslstats
@@ -173,7 +173,7 @@ DTSTART:20261113T231500Z
 DTEND:20261114T004500Z
 SUMMARY:14U AA: Sask Phantoms 1 – Vancouver Aeros 4 (Final)
 LOCATION:Great Plains Arena 1
-DESCRIPTION:FSL 14U AA game #252. Stats: https://replay88.github.io/14u-aa/games/2018716/
+DESCRIPTION:FSL 14U AA game #252. Stats: https://fslstats.com/14u-aa/games/2018716/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018736@fslstats
@@ -182,7 +182,7 @@ DTSTART:20261114T203000Z
 DTEND:20261114T220000Z
 SUMMARY:14U AA: Calgary Glaciers 1 – Sask Phantoms 5 (Final)
 LOCATION:Great Plains Arena 1
-DESCRIPTION:FSL 14U AA game #210. Stats: https://replay88.github.io/14u-aa/games/2018736/
+DESCRIPTION:FSL 14U AA game #210. Stats: https://fslstats.com/14u-aa/games/2018736/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018710@fslstats
@@ -191,7 +191,7 @@ DTSTART:20261115T153000Z
 DTEND:20261115T170000Z
 SUMMARY:14U AA: Vancouver Aeros 2 – Sask Phantoms 0 (Final)
 LOCATION:Great Plains Arena 2
-DESCRIPTION:FSL 14U AA game #256. Stats: https://replay88.github.io/14u-aa/games/2018710/
+DESCRIPTION:FSL 14U AA game #256. Stats: https://fslstats.com/14u-aa/games/2018710/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104722@fslstats
@@ -200,7 +200,7 @@ DTSTART:20270108T220000Z
 DTEND:20270108T233000Z
 SUMMARY:14U AA: Sask Phantoms at Langley Leafs
 LOCATION:Seven Oaks Arena - Red
-DESCRIPTION:FSL 14U AA game #226. Stats: https://replay88.github.io/14u-aa/games/2104722/
+DESCRIPTION:FSL 14U AA game #226. Stats: https://fslstats.com/14u-aa/games/2104722/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104730@fslstats
@@ -209,7 +209,7 @@ DTSTART:20270109T140000Z
 DTEND:20270109T153000Z
 SUMMARY:14U AA: Langley Leafs at Sask Phantoms
 LOCATION:Seven Oaks Arena - Red
-DESCRIPTION:FSL 14U AA game #225. Stats: https://replay88.github.io/14u-aa/games/2104730/
+DESCRIPTION:FSL 14U AA game #225. Stats: https://fslstats.com/14u-aa/games/2104730/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104743@fslstats
@@ -218,7 +218,7 @@ DTSTART:20270110T013000Z
 DTEND:20270110T030000Z
 SUMMARY:14U AA: Vancouver Aeros at Sask Phantoms
 LOCATION:Seven Oaks Arena - Red
-DESCRIPTION:FSL 14U AA game #255. Stats: https://replay88.github.io/14u-aa/games/2104743/
+DESCRIPTION:FSL 14U AA game #255. Stats: https://fslstats.com/14u-aa/games/2104743/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104749@fslstats
@@ -227,7 +227,7 @@ DTSTART:20270110T164500Z
 DTEND:20270110T181500Z
 SUMMARY:14U AA: Sask Phantoms at Vancouver Aeros
 LOCATION:Seven Oaks Arena - Blue
-DESCRIPTION:FSL 14U AA game #246. Stats: https://replay88.github.io/14u-aa/games/2104749/
+DESCRIPTION:FSL 14U AA game #246. Stats: https://fslstats.com/14u-aa/games/2104749/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104794@fslstats
@@ -236,7 +236,7 @@ DTSTART:20270122T201500Z
 DTEND:20270122T214500Z
 SUMMARY:14U AA: Sask Phantoms at Manitoba Mavericks
 LOCATION:Thompson Family Arena - Heavy Metal Place
-DESCRIPTION:FSL 14U AA game #243. Stats: https://replay88.github.io/14u-aa/games/2104794/
+DESCRIPTION:FSL 14U AA game #243. Stats: https://fslstats.com/14u-aa/games/2104794/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104804@fslstats
@@ -245,7 +245,7 @@ DTSTART:20270123T140000Z
 DTEND:20270123T153000Z
 SUMMARY:14U AA: Sask Phantoms at Angels Pro Hockey
 LOCATION:Thompson Family Arena - Heavy Metal Place
-DESCRIPTION:FSL 14U AA game #171. Stats: https://replay88.github.io/14u-aa/games/2104804/
+DESCRIPTION:FSL 14U AA game #171. Stats: https://fslstats.com/14u-aa/games/2104804/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104822@fslstats
@@ -254,7 +254,7 @@ DTSTART:20270124T021500Z
 DTEND:20270124T034500Z
 SUMMARY:14U AA: Manitoba Mavericks at Sask Phantoms
 LOCATION:Morinville Silent Ice Gardens
-DESCRIPTION:FSL 14U AA game #240. Stats: https://replay88.github.io/14u-aa/games/2104822/
+DESCRIPTION:FSL 14U AA game #240. Stats: https://fslstats.com/14u-aa/games/2104822/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104833@fslstats
@@ -263,7 +263,7 @@ DTSTART:20270124T193000Z
 DTEND:20270124T210000Z
 SUMMARY:14U AA: Angels Pro Hockey at Sask Phantoms
 LOCATION:Millwoods Arena A
-DESCRIPTION:FSL 14U AA game #170. Stats: https://replay88.github.io/14u-aa/games/2104833/
+DESCRIPTION:FSL 14U AA game #170. Stats: https://fslstats.com/14u-aa/games/2104833/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104909@fslstats
@@ -272,7 +272,7 @@ DTSTART:20270212T191500Z
 DTEND:20270212T204500Z
 SUMMARY:14U AA: Sask Phantoms at Angels Pro Hockey
 LOCATION:Aberdeen Recreation Complex
-DESCRIPTION:FSL 14U AA game #168. Stats: https://replay88.github.io/14u-aa/games/2104909/
+DESCRIPTION:FSL 14U AA game #168. Stats: https://fslstats.com/14u-aa/games/2104909/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104918@fslstats
@@ -281,7 +281,7 @@ DTSTART:20270213T000000Z
 DTEND:20270213T013000Z
 SUMMARY:14U AA: Manitoba Mavericks at Sask Phantoms
 LOCATION:Aberdeen Recreation Complex
-DESCRIPTION:FSL 14U AA game #245. Stats: https://replay88.github.io/14u-aa/games/2104918/
+DESCRIPTION:FSL 14U AA game #245. Stats: https://fslstats.com/14u-aa/games/2104918/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104936@fslstats
@@ -290,6 +290,6 @@ DTSTART:20270213T193000Z
 DTEND:20270213T210000Z
 SUMMARY:14U AA: Sask Phantoms at Calgary Glaciers
 LOCATION:Aberdeen Recreation Complex
-DESCRIPTION:FSL 14U AA game #212. Stats: https://replay88.github.io/14u-aa/games/2104936/
+DESCRIPTION:FSL 14U AA game #212. Stats: https://fslstats.com/14u-aa/games/2104936/
 END:VEVENT
 END:VCALENDAR

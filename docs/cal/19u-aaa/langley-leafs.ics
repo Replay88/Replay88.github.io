@@ -11,7 +11,7 @@ DTSTART:20260918T210000Z
 DTEND:20260918T223000Z
 SUMMARY:19U AAA: Langley Leafs 6 – Bow Valley Nationals 1 (Final)
 LOCATION:The Rinks at Summit Centre East Rink
-DESCRIPTION:FSL 19U AAA game #708. Stats: https://replay88.github.io/19u-aaa/games/2008402/
+DESCRIPTION:FSL 19U AAA game #708. Stats: https://fslstats.com/19u-aaa/games/2008402/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2008417@fslstats
@@ -20,7 +20,7 @@ DTSTART:20260919T163000Z
 DTEND:20260919T180000Z
 SUMMARY:19U AAA: Langley Leafs 5 – Bow Valley Nationals 4 (Final)
 LOCATION:The Rinks at Summit Centre West Rink
-DESCRIPTION:FSL 19U AAA game #706. Stats: https://replay88.github.io/19u-aaa/games/2008417/
+DESCRIPTION:FSL 19U AAA game #706. Stats: https://fslstats.com/19u-aaa/games/2008417/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2008431@fslstats
@@ -29,7 +29,7 @@ DTSTART:20260920T140000Z
 DTEND:20260920T153000Z
 SUMMARY:19U AAA: Bow Valley Nationals 2 – Langley Leafs 4 (Final)
 LOCATION:The Rinks at Summit Centre West Rink
-DESCRIPTION:FSL 19U AAA game #707. Stats: https://replay88.github.io/19u-aaa/games/2008431/
+DESCRIPTION:FSL 19U AAA game #707. Stats: https://fslstats.com/19u-aaa/games/2008431/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018002@fslstats
@@ -38,7 +38,7 @@ DTSTART:20261002T211500Z
 DTEND:20261002T224500Z
 SUMMARY:19U AAA: Langley Leafs 6 – Jr. Ooks 3 (Final)
 LOCATION:The Rinks at Summit Centre West Rink
-DESCRIPTION:FSL 19U AAA game #734. Stats: https://replay88.github.io/19u-aaa/games/2018002/
+DESCRIPTION:FSL 19U AAA game #734. Stats: https://fslstats.com/19u-aaa/games/2018002/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018019@fslstats
@@ -47,7 +47,7 @@ DTSTART:20261003T191500Z
 DTEND:20261003T204500Z
 SUMMARY:19U AAA: Langley Leafs 3 – Purcell Collegiate- Green 6 (Final)
 LOCATION:The Rinks at Summit Centre West Rink
-DESCRIPTION:FSL 19U AAA game #752. Stats: https://replay88.github.io/19u-aaa/games/2018019/
+DESCRIPTION:FSL 19U AAA game #752. Stats: https://fslstats.com/19u-aaa/games/2018019/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018027@fslstats
@@ -56,7 +56,7 @@ DTSTART:20261004T194500Z
 DTEND:20261004T211500Z
 SUMMARY:19U AAA: Purcell Collegiate- Gold 4 – Langley Leafs 3 (Final)
 LOCATION:The Rinks at Summit Centre East Rink
-DESCRIPTION:FSL 19U AAA game #750. Stats: https://replay88.github.io/19u-aaa/games/2018027/
+DESCRIPTION:FSL 19U AAA game #750. Stats: https://fslstats.com/19u-aaa/games/2018027/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018036@fslstats
@@ -65,7 +65,7 @@ DTSTART:20261010T003000Z
 DTEND:20261010T020000Z
 SUMMARY:19U AAA: Calgary Glaciers 2 – Langley Leafs 9 (Final)
 LOCATION:Canmore Recreation Centre Thelma Crowe
-DESCRIPTION:FSL 19U AAA game #721. Stats: https://replay88.github.io/19u-aaa/games/2018036/
+DESCRIPTION:FSL 19U AAA game #721. Stats: https://fslstats.com/19u-aaa/games/2018036/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018052@fslstats
@@ -74,7 +74,7 @@ DTSTART:20261010T200000Z
 DTEND:20261010T213000Z
 SUMMARY:19U AAA: Bow Valley Nationals 3 – Langley Leafs 0 (Final)
 LOCATION:Canmore Recreation Centre Thelma Crowe
-DESCRIPTION:FSL 19U AAA game #705. Stats: https://replay88.github.io/19u-aaa/games/2018052/
+DESCRIPTION:FSL 19U AAA game #705. Stats: https://fslstats.com/19u-aaa/games/2018052/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018063@fslstats
@@ -83,7 +83,7 @@ DTSTART:20261011T141500Z
 DTEND:20261011T154500Z
 SUMMARY:19U AAA: Langley Leafs 9 – Calgary Glaciers 4 (Final)
 LOCATION:Canmore Recreation Centre Thelma Crowe
-DESCRIPTION:FSL 19U AAA game #722. Stats: https://replay88.github.io/19u-aaa/games/2018063/
+DESCRIPTION:FSL 19U AAA game #722. Stats: https://fslstats.com/19u-aaa/games/2018063/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018142@fslstats
@@ -92,7 +92,7 @@ DTSTART:20261031T001500Z
 DTEND:20261031T014500Z
 SUMMARY:19U AAA: Jr. Ooks 3 – Langley Leafs 4 (Final)
 LOCATION:Silent Ice Center - Hesco Arena
-DESCRIPTION:FSL 19U AAA game #735. Stats: https://replay88.github.io/19u-aaa/games/2018142/
+DESCRIPTION:FSL 19U AAA game #735. Stats: https://fslstats.com/19u-aaa/games/2018142/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018148@fslstats
@@ -101,7 +101,7 @@ DTSTART:20261031T164500Z
 DTEND:20261031T181500Z
 SUMMARY:19U AAA: Langley Leafs 10 – Aurora Hockey Club 1 (Final)
 LOCATION:Silent Ice Center - Hatch Co. Arena
-DESCRIPTION:FSL 19U AAA game #686. Stats: https://replay88.github.io/19u-aaa/games/2018148/
+DESCRIPTION:FSL 19U AAA game #686. Stats: https://fslstats.com/19u-aaa/games/2018148/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018159@fslstats
@@ -110,7 +110,7 @@ DTSTART:20261031T233000Z
 DTEND:20261101T010000Z
 SUMMARY:19U AAA: Langley Leafs 7 – Jr. Ooks 4 (Final)
 LOCATION:Silent Ice Center - Hesco Arena
-DESCRIPTION:FSL 19U AAA game #736. Stats: https://replay88.github.io/19u-aaa/games/2018159/
+DESCRIPTION:FSL 19U AAA game #736. Stats: https://fslstats.com/19u-aaa/games/2018159/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018659@fslstats
@@ -119,7 +119,7 @@ DTSTART:20261101T140000Z
 DTEND:20261101T153000Z
 SUMMARY:19U AAA: Sask Phantoms 1 – Langley Leafs 9 (Final)
 LOCATION:Silent Ice Center - Hesco Arena
-DESCRIPTION:FSL 19U AAA game #756. Stats: https://replay88.github.io/19u-aaa/games/2018659/
+DESCRIPTION:FSL 19U AAA game #756. Stats: https://fslstats.com/19u-aaa/games/2018659/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018803@fslstats
@@ -128,7 +128,7 @@ DTSTART:20261205T010000Z
 DTEND:20261205T023000Z
 SUMMARY:19U AAA: Langley Leafs at Purcell Collegiate- Gold
 LOCATION:Boundary Expo Recreation Centre
-DESCRIPTION:FSL 19U AAA game #748. Stats: https://replay88.github.io/19u-aaa/games/2018803/
+DESCRIPTION:FSL 19U AAA game #748. Stats: https://fslstats.com/19u-aaa/games/2018803/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018812@fslstats
@@ -137,7 +137,7 @@ DTSTART:20261205T160000Z
 DTEND:20261205T173000Z
 SUMMARY:19U AAA: Purcell Collegiate- Green at Langley Leafs
 LOCATION:Boundary Expo Recreation Centre
-DESCRIPTION:FSL 19U AAA game #751. Stats: https://replay88.github.io/19u-aaa/games/2018812/
+DESCRIPTION:FSL 19U AAA game #751. Stats: https://fslstats.com/19u-aaa/games/2018812/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018819@fslstats
@@ -146,7 +146,7 @@ DTSTART:20261205T231500Z
 DTEND:20261206T004500Z
 SUMMARY:19U AAA: Purcell Collegiate- Gold at Langley Leafs
 LOCATION:Boundary Expo Recreation Centre
-DESCRIPTION:FSL 19U AAA game #749. Stats: https://replay88.github.io/19u-aaa/games/2018819/
+DESCRIPTION:FSL 19U AAA game #749. Stats: https://fslstats.com/19u-aaa/games/2018819/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018830@fslstats
@@ -155,7 +155,7 @@ DTSTART:20261206T173000Z
 DTEND:20261206T190000Z
 SUMMARY:19U AAA: Langley Leafs at Purcell Collegiate- Green
 LOCATION:Boundary Expo Recreation Centre
-DESCRIPTION:FSL 19U AAA game #753. Stats: https://replay88.github.io/19u-aaa/games/2018830/
+DESCRIPTION:FSL 19U AAA game #753. Stats: https://fslstats.com/19u-aaa/games/2018830/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104790@fslstats
@@ -164,7 +164,7 @@ DTSTART:20270122T191500Z
 DTEND:20270122T204500Z
 SUMMARY:19U AAA: Langley Leafs at Sask Phantoms
 LOCATION:Martensville Sports Center
-DESCRIPTION:FSL 19U AAA game #757. Stats: https://replay88.github.io/19u-aaa/games/2104790/
+DESCRIPTION:FSL 19U AAA game #757. Stats: https://fslstats.com/19u-aaa/games/2104790/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104815@fslstats
@@ -173,7 +173,7 @@ DTSTART:20270123T210000Z
 DTEND:20270123T223000Z
 SUMMARY:19U AAA: Sask Phantoms at Langley Leafs
 LOCATION:Martensville Sports Center
-DESCRIPTION:FSL 19U AAA game #754. Stats: https://replay88.github.io/19u-aaa/games/2104815/
+DESCRIPTION:FSL 19U AAA game #754. Stats: https://fslstats.com/19u-aaa/games/2104815/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104828@fslstats
@@ -182,7 +182,7 @@ DTSTART:20270124T154500Z
 DTEND:20270124T171500Z
 SUMMARY:19U AAA: Sask Phantoms at Langley Leafs
 LOCATION:Martensville Sports Center
-DESCRIPTION:FSL 19U AAA game #755. Stats: https://replay88.github.io/19u-aaa/games/2104828/
+DESCRIPTION:FSL 19U AAA game #755. Stats: https://fslstats.com/19u-aaa/games/2104828/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104910@fslstats
@@ -191,7 +191,7 @@ DTSTART:20270212T191500Z
 DTEND:20270212T204500Z
 SUMMARY:19U AAA: Langley Leafs at Purcell Collegiate- Gold
 LOCATION:Planet Ice - Total Sport Entertainment (Ice 3)
-DESCRIPTION:FSL 19U AAA game #724. Stats: https://replay88.github.io/19u-aaa/games/2104910/
+DESCRIPTION:FSL 19U AAA game #724. Stats: https://fslstats.com/19u-aaa/games/2104910/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104921@fslstats
@@ -200,7 +200,7 @@ DTSTART:20270213T020000Z
 DTEND:20270213T033000Z
 SUMMARY:19U AAA: Langley Leafs at Sask Phantoms
 LOCATION:Planet Ice - Total Sport Entertainment (Ice 4)
-DESCRIPTION:FSL 19U AAA game #683. Stats: https://replay88.github.io/19u-aaa/games/2104921/
+DESCRIPTION:FSL 19U AAA game #683. Stats: https://fslstats.com/19u-aaa/games/2104921/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104939@fslstats
@@ -209,7 +209,7 @@ DTSTART:20270213T213000Z
 DTEND:20270213T230000Z
 SUMMARY:19U AAA: Calgary Glaciers at Langley Leafs
 LOCATION:The Rinks at Summit Centre West Rink
-DESCRIPTION:FSL 19U AAA game #728. Stats: https://replay88.github.io/19u-aaa/games/2104939/
+DESCRIPTION:FSL 19U AAA game #728. Stats: https://fslstats.com/19u-aaa/games/2104939/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104958@fslstats
@@ -218,6 +218,6 @@ DTSTART:20270214T183000Z
 DTEND:20270214T200000Z
 SUMMARY:19U AAA: Aurora Hockey Club at Langley Leafs
 LOCATION:Planet Ice - Total Sport Entertainment (Ice 3)
-DESCRIPTION:FSL 19U AAA game #684. Stats: https://replay88.github.io/19u-aaa/games/2104958/
+DESCRIPTION:FSL 19U AAA game #684. Stats: https://fslstats.com/19u-aaa/games/2104958/
 END:VEVENT
 END:VCALENDAR

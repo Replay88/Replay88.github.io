@@ -11,7 +11,7 @@ DTSTART:20260918T193000Z
 DTEND:20260918T210000Z
 SUMMARY:14U AA: Langley Leafs 0 – Manitoba Mavericks 9 (Final)
 LOCATION:East Calgary Twin Arena Red
-DESCRIPTION:FSL 14U AA game #223. Stats: https://replay88.github.io/14u-aa/games/2008400/
+DESCRIPTION:FSL 14U AA game #223. Stats: https://fslstats.com/14u-aa/games/2008400/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2008416@fslstats
@@ -20,7 +20,7 @@ DTSTART:20260919T161500Z
 DTEND:20260919T174500Z
 SUMMARY:14U AA: Manitoba Mavericks 8 – Langley Leafs 1 (Final)
 LOCATION:East Calgary Twin Arena Red
-DESCRIPTION:FSL 14U AA game #220. Stats: https://replay88.github.io/14u-aa/games/2008416/
+DESCRIPTION:FSL 14U AA game #220. Stats: https://fslstats.com/14u-aa/games/2008416/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2008428@fslstats
@@ -29,7 +29,7 @@ DTSTART:20260920T004500Z
 DTEND:20260920T021500Z
 SUMMARY:14U AA: Bow Valley Nationals 3 – Manitoba Mavericks 6 (Final)
 LOCATION:SLS Centre - Totem 2
-DESCRIPTION:FSL 14U AA game #219. Stats: https://replay88.github.io/14u-aa/games/2008428/
+DESCRIPTION:FSL 14U AA game #219. Stats: https://fslstats.com/14u-aa/games/2008428/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2008430@fslstats
@@ -38,7 +38,7 @@ DTSTART:20260920T141500Z
 DTEND:20260920T154500Z
 SUMMARY:14U AA: Bow Valley Nationals 1 – Manitoba Mavericks 6 (Final)
 LOCATION:SLS Centre - Totem 1
-DESCRIPTION:FSL 14U AA game #189. Stats: https://replay88.github.io/14u-aa/games/2008430/
+DESCRIPTION:FSL 14U AA game #189. Stats: https://fslstats.com/14u-aa/games/2008430/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018005@fslstats
@@ -47,7 +47,7 @@ DTSTART:20261003T004500Z
 DTEND:20261003T021500Z
 SUMMARY:14U AA: Manitoba Mavericks 2 – Vancouver Aeros 1 (Final)
 LOCATION:Planet Ice - Delta - Canadian
-DESCRIPTION:FSL 14U AA game #249. Stats: https://replay88.github.io/14u-aa/games/2018005/
+DESCRIPTION:FSL 14U AA game #249. Stats: https://fslstats.com/14u-aa/games/2018005/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018009@fslstats
@@ -56,7 +56,7 @@ DTSTART:20261003T140000Z
 DTEND:20261003T153000Z
 SUMMARY:14U AA: Langley Leafs 1 – Manitoba Mavericks 4 (Final)
 LOCATION:The Rinks at Summit Centre East Rink
-DESCRIPTION:FSL 14U AA game #224. Stats: https://replay88.github.io/14u-aa/games/2018009/
+DESCRIPTION:FSL 14U AA game #224. Stats: https://fslstats.com/14u-aa/games/2018009/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018020@fslstats
@@ -65,7 +65,7 @@ DTSTART:20261004T011500Z
 DTEND:20261004T024500Z
 SUMMARY:14U AA: Vancouver Aeros 5 – Manitoba Mavericks 2 (Final)
 LOCATION:Planet Ice - Delta - American
-DESCRIPTION:FSL 14U AA game #251. Stats: https://replay88.github.io/14u-aa/games/2018020/
+DESCRIPTION:FSL 14U AA game #251. Stats: https://fslstats.com/14u-aa/games/2018020/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018023@fslstats
@@ -74,7 +74,7 @@ DTSTART:20261004T141500Z
 DTEND:20261004T154500Z
 SUMMARY:14U AA: Manitoba Mavericks 6 – Langley Leafs 0 (Final)
 LOCATION:The Rinks at Summit Centre West Rink
-DESCRIPTION:FSL 14U AA game #221. Stats: https://replay88.github.io/14u-aa/games/2018023/
+DESCRIPTION:FSL 14U AA game #221. Stats: https://fslstats.com/14u-aa/games/2018023/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018034@fslstats
@@ -83,7 +83,7 @@ DTSTART:20261009T233000Z
 DTEND:20261010T010000Z
 SUMMARY:14U AA: Manitoba Mavericks 4 – Calgary Glaciers 1 (Final)
 LOCATION:Seven Oaks Arena - Blue
-DESCRIPTION:FSL 14U AA game #208. Stats: https://replay88.github.io/14u-aa/games/2018034/
+DESCRIPTION:FSL 14U AA game #208. Stats: https://fslstats.com/14u-aa/games/2018034/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018046@fslstats
@@ -92,7 +92,7 @@ DTSTART:20261010T163000Z
 DTEND:20261010T180000Z
 SUMMARY:14U AA: Sask Phantoms 0 – Manitoba Mavericks 5 (Final)
 LOCATION:Seven Oaks Arena - Blue
-DESCRIPTION:FSL 14U AA game #205. Stats: https://replay88.github.io/14u-aa/games/2018046/
+DESCRIPTION:FSL 14U AA game #205. Stats: https://fslstats.com/14u-aa/games/2018046/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018055@fslstats
@@ -101,7 +101,7 @@ DTSTART:20261010T231500Z
 DTEND:20261011T004500Z
 SUMMARY:14U AA: Manitoba Mavericks 7 – Bow Valley Nationals 0 (Final)
 LOCATION:Seven Oaks Arena - Blue
-DESCRIPTION:FSL 14U AA game #190. Stats: https://replay88.github.io/14u-aa/games/2018055/
+DESCRIPTION:FSL 14U AA game #190. Stats: https://fslstats.com/14u-aa/games/2018055/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018068@fslstats
@@ -110,7 +110,7 @@ DTSTART:20261011T171500Z
 DTEND:20261011T184500Z
 SUMMARY:14U AA: Angels Pro Hockey 0 – Manitoba Mavericks 4 (Final)
 LOCATION:Seven Oaks Arena - Blue
-DESCRIPTION:FSL 14U AA game #241. Stats: https://replay88.github.io/14u-aa/games/2018068/
+DESCRIPTION:FSL 14U AA game #241. Stats: https://fslstats.com/14u-aa/games/2018068/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018678@fslstats
@@ -119,7 +119,7 @@ DTSTART:20261107T020000Z
 DTEND:20261107T033000Z
 SUMMARY:14U AA: Manitoba Mavericks 9 – Sask Phantoms 0 (Final)
 LOCATION:Aberdeen Recreation Complex
-DESCRIPTION:FSL 14U AA game #244. Stats: https://replay88.github.io/14u-aa/games/2018678/
+DESCRIPTION:FSL 14U AA game #244. Stats: https://fslstats.com/14u-aa/games/2018678/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018684@fslstats
@@ -128,7 +128,7 @@ DTSTART:20261107T153000Z
 DTEND:20261107T170000Z
 SUMMARY:14U AA: Bow Valley Nationals 0 – Manitoba Mavericks 4 (Final)
 LOCATION:Aberdeen Recreation Complex
-DESCRIPTION:FSL 14U AA game #188. Stats: https://replay88.github.io/14u-aa/games/2018684/
+DESCRIPTION:FSL 14U AA game #188. Stats: https://fslstats.com/14u-aa/games/2018684/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018698@fslstats
@@ -137,7 +137,7 @@ DTSTART:20261108T013000Z
 DTEND:20261108T030000Z
 SUMMARY:14U AA: Sask Phantoms 1 – Manitoba Mavericks 5 (Final)
 LOCATION:Aberdeen Recreation Complex
-DESCRIPTION:FSL 14U AA game #242. Stats: https://replay88.github.io/14u-aa/games/2018698/
+DESCRIPTION:FSL 14U AA game #242. Stats: https://fslstats.com/14u-aa/games/2018698/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018702@fslstats
@@ -146,7 +146,7 @@ DTSTART:20261108T163000Z
 DTEND:20261108T180000Z
 SUMMARY:14U AA: Manitoba Mavericks 4 – Bow Valley Nationals 0 (Final)
 LOCATION:Aberdeen Recreation Complex
-DESCRIPTION:FSL 14U AA game #191. Stats: https://replay88.github.io/14u-aa/games/2018702/
+DESCRIPTION:FSL 14U AA game #191. Stats: https://fslstats.com/14u-aa/games/2018702/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018752@fslstats
@@ -155,7 +155,7 @@ DTSTART:20261113T181500Z
 DTEND:20261113T194500Z
 SUMMARY:14U AA: Sask Phantoms 3 – Manitoba Mavericks 6 (Final)
 LOCATION:7 Chiefs Sportsplex & Jim Starlight Centre (2)
-DESCRIPTION:FSL 14U AA game #239. Stats: https://replay88.github.io/14u-aa/games/2018752/
+DESCRIPTION:FSL 14U AA game #239. Stats: https://fslstats.com/14u-aa/games/2018752/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018726@fslstats
@@ -164,7 +164,7 @@ DTSTART:20261114T151500Z
 DTEND:20261114T164500Z
 SUMMARY:14U AA: Calgary Glaciers 1 – Manitoba Mavericks 9 (Final)
 LOCATION:Great Plains Arena 2
-DESCRIPTION:FSL 14U AA game #206. Stats: https://replay88.github.io/14u-aa/games/2018726/
+DESCRIPTION:FSL 14U AA game #206. Stats: https://fslstats.com/14u-aa/games/2018726/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018708@fslstats
@@ -173,7 +173,7 @@ DTSTART:20261114T220000Z
 DTEND:20261114T233000Z
 SUMMARY:14U AA: Manitoba Mavericks 3 – Vancouver Aeros 1 (Final)
 LOCATION:7 Chiefs Sportsplex & Jim Starlight Centre (2)
-DESCRIPTION:FSL 14U AA game #248. Stats: https://replay88.github.io/14u-aa/games/2018708/
+DESCRIPTION:FSL 14U AA game #248. Stats: https://fslstats.com/14u-aa/games/2018708/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018711@fslstats
@@ -182,7 +182,7 @@ DTSTART:20261115T161500Z
 DTEND:20261115T174500Z
 SUMMARY:14U AA: Manitoba Mavericks 2 – Calgary Glaciers 1 (Final)
 LOCATION:Great Plains Arena 1
-DESCRIPTION:FSL 14U AA game #209. Stats: https://replay88.github.io/14u-aa/games/2018711/
+DESCRIPTION:FSL 14U AA game #209. Stats: https://fslstats.com/14u-aa/games/2018711/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104716@fslstats
@@ -191,7 +191,7 @@ DTSTART:20270108T171500Z
 DTEND:20270108T184500Z
 SUMMARY:14U AA: Manitoba Mavericks at Langley Leafs
 LOCATION:Seven Oaks Arena - Red
-DESCRIPTION:FSL 14U AA game #870. Stats: https://replay88.github.io/14u-aa/games/2104716/
+DESCRIPTION:FSL 14U AA game #870. Stats: https://fslstats.com/14u-aa/games/2104716/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104726@fslstats
@@ -200,7 +200,7 @@ DTSTART:20270109T001500Z
 DTEND:20270109T014500Z
 SUMMARY:14U AA: Vancouver Aeros at Manitoba Mavericks
 LOCATION:Seven Oaks Arena - Red
-DESCRIPTION:FSL 14U AA game #250. Stats: https://replay88.github.io/14u-aa/games/2104726/
+DESCRIPTION:FSL 14U AA game #250. Stats: https://fslstats.com/14u-aa/games/2104726/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104732@fslstats
@@ -209,7 +209,7 @@ DTSTART:20270109T161500Z
 DTEND:20270109T174500Z
 SUMMARY:14U AA: Manitoba Mavericks at Vancouver Aeros
 LOCATION:Seven Oaks Arena - Red
-DESCRIPTION:FSL 14U AA game #247. Stats: https://replay88.github.io/14u-aa/games/2104732/
+DESCRIPTION:FSL 14U AA game #247. Stats: https://fslstats.com/14u-aa/games/2104732/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104741@fslstats
@@ -218,7 +218,7 @@ DTSTART:20270109T231500Z
 DTEND:20270110T004500Z
 SUMMARY:14U AA: Langley Leafs at Manitoba Mavericks
 LOCATION:Seven Oaks Arena - Red
-DESCRIPTION:FSL 14U AA game #222. Stats: https://replay88.github.io/14u-aa/games/2104741/
+DESCRIPTION:FSL 14U AA game #222. Stats: https://fslstats.com/14u-aa/games/2104741/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104794@fslstats
@@ -227,7 +227,7 @@ DTSTART:20270122T201500Z
 DTEND:20270122T214500Z
 SUMMARY:14U AA: Sask Phantoms at Manitoba Mavericks
 LOCATION:Thompson Family Arena - Heavy Metal Place
-DESCRIPTION:FSL 14U AA game #243. Stats: https://replay88.github.io/14u-aa/games/2104794/
+DESCRIPTION:FSL 14U AA game #243. Stats: https://fslstats.com/14u-aa/games/2104794/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104816@fslstats
@@ -236,7 +236,7 @@ DTSTART:20270123T214500Z
 DTEND:20270123T231500Z
 SUMMARY:14U AA: Angels Pro Hockey at Manitoba Mavericks
 LOCATION:Community Arena - Heavy Metal Place
-DESCRIPTION:FSL 14U AA game #164. Stats: https://replay88.github.io/14u-aa/games/2104816/
+DESCRIPTION:FSL 14U AA game #164. Stats: https://fslstats.com/14u-aa/games/2104816/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104822@fslstats
@@ -245,7 +245,7 @@ DTSTART:20270124T021500Z
 DTEND:20270124T034500Z
 SUMMARY:14U AA: Manitoba Mavericks at Sask Phantoms
 LOCATION:Morinville Silent Ice Gardens
-DESCRIPTION:FSL 14U AA game #240. Stats: https://replay88.github.io/14u-aa/games/2104822/
+DESCRIPTION:FSL 14U AA game #240. Stats: https://fslstats.com/14u-aa/games/2104822/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104825@fslstats
@@ -254,7 +254,7 @@ DTSTART:20270124T141500Z
 DTEND:20270124T154500Z
 SUMMARY:14U AA: Manitoba Mavericks at Angels Pro Hockey
 LOCATION:Thompson Family Arena - Heavy Metal Place
-DESCRIPTION:FSL 14U AA game #167. Stats: https://replay88.github.io/14u-aa/games/2104825/
+DESCRIPTION:FSL 14U AA game #167. Stats: https://fslstats.com/14u-aa/games/2104825/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104905@fslstats
@@ -263,7 +263,7 @@ DTSTART:20270212T141500Z
 DTEND:20270212T154500Z
 SUMMARY:14U AA: Angels Pro Hockey at Manitoba Mavericks
 LOCATION:Aberdeen Recreation Complex
-DESCRIPTION:FSL 14U AA game #166. Stats: https://replay88.github.io/14u-aa/games/2104905/
+DESCRIPTION:FSL 14U AA game #166. Stats: https://fslstats.com/14u-aa/games/2104905/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104918@fslstats
@@ -272,7 +272,7 @@ DTSTART:20270213T000000Z
 DTEND:20270213T013000Z
 SUMMARY:14U AA: Manitoba Mavericks at Sask Phantoms
 LOCATION:Aberdeen Recreation Complex
-DESCRIPTION:FSL 14U AA game #245. Stats: https://replay88.github.io/14u-aa/games/2104918/
+DESCRIPTION:FSL 14U AA game #245. Stats: https://fslstats.com/14u-aa/games/2104918/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104941@fslstats
@@ -281,7 +281,7 @@ DTSTART:20270213T214500Z
 DTEND:20270213T231500Z
 SUMMARY:14U AA: Manitoba Mavericks at Angels Pro Hockey
 LOCATION:Aberdeen Recreation Complex
-DESCRIPTION:FSL 14U AA game #165. Stats: https://replay88.github.io/14u-aa/games/2104941/
+DESCRIPTION:FSL 14U AA game #165. Stats: https://fslstats.com/14u-aa/games/2104941/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104948@fslstats
@@ -290,6 +290,6 @@ DTSTART:20270214T023000Z
 DTEND:20270214T040000Z
 SUMMARY:14U AA: Calgary Glaciers at Manitoba Mavericks
 LOCATION:Aberdeen Recreation Complex
-DESCRIPTION:FSL 14U AA game #207. Stats: https://replay88.github.io/14u-aa/games/2104948/
+DESCRIPTION:FSL 14U AA game #207. Stats: https://fslstats.com/14u-aa/games/2104948/
 END:VEVENT
 END:VCALENDAR

@@ -11,7 +11,7 @@ DTSTART:20260926T013000Z
 DTEND:20260926T030000Z
 SUMMARY:16U AA: Manitoba Mavericks 6 – Sask Phantoms 0 (Final)
 LOCATION:Seven Oaks Arena - Blue
-DESCRIPTION:FSL 16U AA game #852. Stats: https://replay88.github.io/16u-aa/games/2008450/
+DESCRIPTION:FSL 16U AA game #852. Stats: https://fslstats.com/16u-aa/games/2008450/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2008455@fslstats
@@ -20,7 +20,7 @@ DTSTART:20260926T153000Z
 DTEND:20260926T170000Z
 SUMMARY:16U AA: Sask Phantoms 4 – Angels Pro Hockey 0 (Final)
 LOCATION:Seven Oaks Arena - Blue
-DESCRIPTION:FSL 16U AA game #790. Stats: https://replay88.github.io/16u-aa/games/2008455/
+DESCRIPTION:FSL 16U AA game #790. Stats: https://fslstats.com/16u-aa/games/2008455/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2008465@fslstats
@@ -29,7 +29,7 @@ DTSTART:20260927T023000Z
 DTEND:20260927T040000Z
 SUMMARY:16U AA: Sask Phantoms 0 – Manitoba Mavericks 8 (Final)
 LOCATION:Seven Oaks Arena - Blue
-DESCRIPTION:FSL 16U AA game #851. Stats: https://replay88.github.io/16u-aa/games/2008465/
+DESCRIPTION:FSL 16U AA game #851. Stats: https://fslstats.com/16u-aa/games/2008465/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2008470@fslstats
@@ -38,7 +38,7 @@ DTSTART:20260927T150000Z
 DTEND:20260927T163000Z
 SUMMARY:16U AA: Angels Pro Hockey 2 – Sask Phantoms 3 (Final)
 LOCATION:Seven Oaks Arena - Blue
-DESCRIPTION:FSL 16U AA game #791. Stats: https://replay88.github.io/16u-aa/games/2008470/
+DESCRIPTION:FSL 16U AA game #791. Stats: https://fslstats.com/16u-aa/games/2008470/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024401@fslstats
@@ -47,7 +47,7 @@ DTSTART:20261009T201500Z
 DTEND:20261009T214500Z
 SUMMARY:16U AA: Victoria Hockey Academy 4 – Sask Phantoms 1 (Final)
 LOCATION:Aberdeen Recreation Complex
-DESCRIPTION:FSL 16U AA game #860. Stats: https://replay88.github.io/16u-aa/games/2024401/
+DESCRIPTION:FSL 16U AA game #860. Stats: https://fslstats.com/16u-aa/games/2024401/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024404@fslstats
@@ -56,7 +56,7 @@ DTSTART:20261010T150000Z
 DTEND:20261010T163000Z
 SUMMARY:16U AA: Sask Phantoms 2 – Angels Pro Hockey 1 (Final)
 LOCATION:Aberdeen Recreation Complex
-DESCRIPTION:FSL 16U AA game #786. Stats: https://replay88.github.io/16u-aa/games/2024404/
+DESCRIPTION:FSL 16U AA game #786. Stats: https://fslstats.com/16u-aa/games/2024404/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024406@fslstats
@@ -65,7 +65,7 @@ DTSTART:20261011T014500Z
 DTEND:20261011T031500Z
 SUMMARY:16U AA: Sask Phantoms 3 – Victoria Hockey Academy 1 (Final)
 LOCATION:Aberdeen Recreation Complex
-DESCRIPTION:FSL 16U AA game #859. Stats: https://replay88.github.io/16u-aa/games/2024406/
+DESCRIPTION:FSL 16U AA game #859. Stats: https://fslstats.com/16u-aa/games/2024406/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024409@fslstats
@@ -74,7 +74,7 @@ DTSTART:20261011T190000Z
 DTEND:20261011T203000Z
 SUMMARY:16U AA: Sask Phantoms 0 – Victoria Hockey Academy 5 (Final)
 LOCATION:Aberdeen Recreation Complex
-DESCRIPTION:FSL 16U AA game #862. Stats: https://replay88.github.io/16u-aa/games/2024409/
+DESCRIPTION:FSL 16U AA game #862. Stats: https://fslstats.com/16u-aa/games/2024409/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024410@fslstats
@@ -83,7 +83,7 @@ DTSTART:20261023T230000Z
 DTEND:20261024T003000Z
 SUMMARY:16U AA: Calgary Phoenix 2 – Sask Phantoms 6 (Final)
 LOCATION:Aberdeen Recreation Complex
-DESCRIPTION:FSL 16U AA game #835. Stats: https://replay88.github.io/16u-aa/games/2024410/
+DESCRIPTION:FSL 16U AA game #835. Stats: https://fslstats.com/16u-aa/games/2024410/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024412@fslstats
@@ -92,7 +92,7 @@ DTSTART:20261024T150000Z
 DTEND:20261024T163000Z
 SUMMARY:16U AA: Sask Phantoms 3 – Calgary Glaciers 4 (Final)
 LOCATION:Aberdeen Recreation Complex
-DESCRIPTION:FSL 16U AA game #815. Stats: https://replay88.github.io/16u-aa/games/2024412/
+DESCRIPTION:FSL 16U AA game #815. Stats: https://fslstats.com/16u-aa/games/2024412/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024414@fslstats
@@ -101,7 +101,7 @@ DTSTART:20261024T201500Z
 DTEND:20261024T214500Z
 SUMMARY:16U AA: Calgary Glaciers 1 – Sask Phantoms 3 (Final)
 LOCATION:Aberdeen Recreation Complex
-DESCRIPTION:FSL 16U AA game #816. Stats: https://replay88.github.io/16u-aa/games/2024414/
+DESCRIPTION:FSL 16U AA game #816. Stats: https://fslstats.com/16u-aa/games/2024414/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024417@fslstats
@@ -110,7 +110,7 @@ DTSTART:20261025T180000Z
 DTEND:20261025T193000Z
 SUMMARY:16U AA: Sask Phantoms 1 – Calgary Glaciers 2 (Final)
 LOCATION:Aberdeen Recreation Complex
-DESCRIPTION:FSL 16U AA game #817. Stats: https://replay88.github.io/16u-aa/games/2024417/
+DESCRIPTION:FSL 16U AA game #817. Stats: https://fslstats.com/16u-aa/games/2024417/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024423@fslstats
@@ -119,7 +119,7 @@ DTSTART:20261106T190000Z
 DTEND:20261106T203000Z
 SUMMARY:16U AA: Sask Phantoms 6 – Calgary Phoenix 1 (Final)
 LOCATION:Seven Oaks Arena - Blue
-DESCRIPTION:FSL 16U AA game #838. Stats: https://replay88.github.io/16u-aa/games/2024423/
+DESCRIPTION:FSL 16U AA game #838. Stats: https://fslstats.com/16u-aa/games/2024423/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024425@fslstats
@@ -128,7 +128,7 @@ DTSTART:20261107T000000Z
 DTEND:20261107T013000Z
 SUMMARY:16U AA: Sask Phantoms 4 – Angels Pro Hockey 3 (Final)
 LOCATION:Seven Oaks Arena - Red
-DESCRIPTION:FSL 16U AA game #800. Stats: https://replay88.github.io/16u-aa/games/2024425/
+DESCRIPTION:FSL 16U AA game #800. Stats: https://fslstats.com/16u-aa/games/2024425/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024426@fslstats
@@ -137,7 +137,7 @@ DTSTART:20261107T143000Z
 DTEND:20261107T160000Z
 SUMMARY:16U AA: Angels Pro Hockey 1 – Sask Phantoms 3 (Final)
 LOCATION:Seven Oaks Arena - Red
-DESCRIPTION:FSL 16U AA game #866. Stats: https://replay88.github.io/16u-aa/games/2024426/
+DESCRIPTION:FSL 16U AA game #866. Stats: https://fslstats.com/16u-aa/games/2024426/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024428@fslstats
@@ -146,7 +146,7 @@ DTSTART:20261107T210000Z
 DTEND:20261107T223000Z
 SUMMARY:16U AA: Sask Phantoms 4 – Calgary Phoenix 0 (Final)
 LOCATION:Seven Oaks Arena - Blue
-DESCRIPTION:FSL 16U AA game #836. Stats: https://replay88.github.io/16u-aa/games/2024428/
+DESCRIPTION:FSL 16U AA game #836. Stats: https://fslstats.com/16u-aa/games/2024428/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024431@fslstats
@@ -155,7 +155,7 @@ DTSTART:20261108T164500Z
 DTEND:20261108T181500Z
 SUMMARY:16U AA: Manitoba Mavericks 5 – Sask Phantoms 0 (Final)
 LOCATION:Seven Oaks Arena - Blue
-DESCRIPTION:FSL 16U AA game #789. Stats: https://replay88.github.io/16u-aa/games/2024431/
+DESCRIPTION:FSL 16U AA game #789. Stats: https://fslstats.com/16u-aa/games/2024431/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024444@fslstats
@@ -164,7 +164,7 @@ DTSTART:20261205T020000Z
 DTEND:20261205T033000Z
 SUMMARY:16U AA: Sask Phantoms at Victoria Hockey Academy
 LOCATION:Planet Ice - Total Sport Entertainment (Ice 4)
-DESCRIPTION:FSL 16U AA game #863. Stats: https://replay88.github.io/16u-aa/games/2024444/
+DESCRIPTION:FSL 16U AA game #863. Stats: https://fslstats.com/16u-aa/games/2024444/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024441@fslstats
@@ -173,7 +173,7 @@ DTSTART:20261205T204500Z
 DTEND:20261205T221500Z
 SUMMARY:16U AA: Victoria Hockey Academy at Sask Phantoms
 LOCATION:Richmond Olympic Oval - North
-DESCRIPTION:FSL 16U AA game #864. Stats: https://replay88.github.io/16u-aa/games/2024441/
+DESCRIPTION:FSL 16U AA game #864. Stats: https://fslstats.com/16u-aa/games/2024441/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024442@fslstats
@@ -182,7 +182,7 @@ DTSTART:20261206T150000Z
 DTEND:20261206T163000Z
 SUMMARY:16U AA: Victoria Hockey Academy at Sask Phantoms
 LOCATION:Richmond Olympic Oval - North
-DESCRIPTION:FSL 16U AA game #861. Stats: https://replay88.github.io/16u-aa/games/2024442/
+DESCRIPTION:FSL 16U AA game #861. Stats: https://fslstats.com/16u-aa/games/2024442/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104719@fslstats
@@ -191,7 +191,7 @@ DTSTART:20270109T004500Z
 DTEND:20270109T021500Z
 SUMMARY:16U AA: Calgary Glaciers at Sask Phantoms
 LOCATION:Lundar Arena
-DESCRIPTION:FSL 16U AA game #819. Stats: https://replay88.github.io/16u-aa/games/2104719/
+DESCRIPTION:FSL 16U AA game #819. Stats: https://fslstats.com/16u-aa/games/2104719/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104714@fslstats
@@ -200,7 +200,7 @@ DTSTART:20270109T143000Z
 DTEND:20270109T160000Z
 SUMMARY:16U AA: Sask Phantoms at Manitoba Mavericks
 LOCATION:Lundar Arena
-DESCRIPTION:FSL 16U AA game #847. Stats: https://replay88.github.io/16u-aa/games/2104714/
+DESCRIPTION:FSL 16U AA game #847. Stats: https://fslstats.com/16u-aa/games/2104714/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104746@fslstats
@@ -209,7 +209,7 @@ DTSTART:20270109T201500Z
 DTEND:20270109T214500Z
 SUMMARY:16U AA: Calgary Glaciers at Sask Phantoms
 LOCATION:Lundar Arena
-DESCRIPTION:FSL 16U AA game #821. Stats: https://replay88.github.io/16u-aa/games/2104746/
+DESCRIPTION:FSL 16U AA game #821. Stats: https://fslstats.com/16u-aa/games/2104746/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104753@fslstats
@@ -218,7 +218,7 @@ DTSTART:20270110T194500Z
 DTEND:20270110T211500Z
 SUMMARY:16U AA: Manitoba Mavericks at Sask Phantoms
 LOCATION:Lundar Arena
-DESCRIPTION:FSL 16U AA game #848. Stats: https://replay88.github.io/16u-aa/games/2104753/
+DESCRIPTION:FSL 16U AA game #848. Stats: https://fslstats.com/16u-aa/games/2104753/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104755@fslstats
@@ -227,7 +227,7 @@ DTSTART:20270115T170000Z
 DTEND:20270115T183000Z
 SUMMARY:16U AA: Sask Phantoms at Angels Pro Hockey
 LOCATION:Morinville Silent Ice Gardens
-DESCRIPTION:FSL 16U AA game #788. Stats: https://replay88.github.io/16u-aa/games/2104755/
+DESCRIPTION:FSL 16U AA game #788. Stats: https://fslstats.com/16u-aa/games/2104755/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104764@fslstats
@@ -236,7 +236,7 @@ DTSTART:20270116T140000Z
 DTEND:20270116T153000Z
 SUMMARY:16U AA: Angels Pro Hockey at Sask Phantoms
 LOCATION:Morinville Silent Ice Gardens
-DESCRIPTION:FSL 16U AA game #787. Stats: https://replay88.github.io/16u-aa/games/2104764/
+DESCRIPTION:FSL 16U AA game #787. Stats: https://fslstats.com/16u-aa/games/2104764/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104777@fslstats
@@ -245,7 +245,7 @@ DTSTART:20270117T023000Z
 DTEND:20270117T040000Z
 SUMMARY:16U AA: Sask Phantoms at Manitoba Mavericks
 LOCATION:Morinville Silent Ice Gardens
-DESCRIPTION:FSL 16U AA game #853. Stats: https://replay88.github.io/16u-aa/games/2104777/
+DESCRIPTION:FSL 16U AA game #853. Stats: https://fslstats.com/16u-aa/games/2104777/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104781@fslstats
@@ -254,7 +254,7 @@ DTSTART:20270117T163000Z
 DTEND:20270117T180000Z
 SUMMARY:16U AA: Manitoba Mavericks at Sask Phantoms
 LOCATION:Morinville Silent Ice Gardens
-DESCRIPTION:FSL 16U AA game #854. Stats: https://replay88.github.io/16u-aa/games/2104781/
+DESCRIPTION:FSL 16U AA game #854. Stats: https://fslstats.com/16u-aa/games/2104781/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104729@fslstats
@@ -263,7 +263,7 @@ DTSTART:20270129T181500Z
 DTEND:20270129T194500Z
 SUMMARY:16U AA: Sask Phantoms at Calgary Glaciers
 LOCATION:Deerfoot Sportsplex
-DESCRIPTION:FSL 16U AA game #820. Stats: https://replay88.github.io/16u-aa/games/2104729/
+DESCRIPTION:FSL 16U AA game #820. Stats: https://fslstats.com/16u-aa/games/2104729/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104845@fslstats
@@ -272,7 +272,7 @@ DTSTART:20270130T014500Z
 DTEND:20270130T031500Z
 SUMMARY:16U AA: Calgary Phoenix at Sask Phantoms
 LOCATION:Deerfoot Sportsplex
-DESCRIPTION:FSL 16U AA game #774. Stats: https://replay88.github.io/16u-aa/games/2104845/
+DESCRIPTION:FSL 16U AA game #774. Stats: https://fslstats.com/16u-aa/games/2104845/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104860@fslstats
@@ -281,7 +281,7 @@ DTSTART:20270130T214500Z
 DTEND:20270130T231500Z
 SUMMARY:16U AA: Calgary Phoenix at Sask Phantoms
 LOCATION:Deerfoot Sportsplex
-DESCRIPTION:FSL 16U AA game #837. Stats: https://replay88.github.io/16u-aa/games/2104860/
+DESCRIPTION:FSL 16U AA game #837. Stats: https://fslstats.com/16u-aa/games/2104860/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104877@fslstats
@@ -290,6 +290,6 @@ DTSTART:20270131T170000Z
 DTEND:20270131T183000Z
 SUMMARY:16U AA: Calgary Phoenix at Sask Phantoms
 LOCATION:Deerfoot Sportsplex
-DESCRIPTION:FSL 16U AA game #839. Stats: https://replay88.github.io/16u-aa/games/2104877/
+DESCRIPTION:FSL 16U AA game #839. Stats: https://fslstats.com/16u-aa/games/2104877/
 END:VEVENT
 END:VCALENDAR

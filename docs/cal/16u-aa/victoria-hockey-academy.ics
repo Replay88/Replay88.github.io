@@ -11,7 +11,7 @@ DTSTART:20261009T201500Z
 DTEND:20261009T214500Z
 SUMMARY:16U AA: Victoria Hockey Academy 4 – Sask Phantoms 1 (Final)
 LOCATION:Aberdeen Recreation Complex
-DESCRIPTION:FSL 16U AA game #860. Stats: https://replay88.github.io/16u-aa/games/2024401/
+DESCRIPTION:FSL 16U AA game #860. Stats: https://fslstats.com/16u-aa/games/2024401/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024402@fslstats
@@ -20,7 +20,7 @@ DTSTART:20261010T014500Z
 DTEND:20261010T031500Z
 SUMMARY:16U AA: Angels Pro Hockey 2 – Victoria Hockey Academy 5 (Final)
 LOCATION:Aberdeen Recreation Complex
-DESCRIPTION:FSL 16U AA game #792. Stats: https://replay88.github.io/16u-aa/games/2024402/
+DESCRIPTION:FSL 16U AA game #792. Stats: https://fslstats.com/16u-aa/games/2024402/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024405@fslstats
@@ -29,7 +29,7 @@ DTSTART:20261010T201500Z
 DTEND:20261010T214500Z
 SUMMARY:16U AA: Angels Pro Hockey 3 – Victoria Hockey Academy 4 (Final)
 LOCATION:Aberdeen Recreation Complex
-DESCRIPTION:FSL 16U AA game #794. Stats: https://replay88.github.io/16u-aa/games/2024405/
+DESCRIPTION:FSL 16U AA game #794. Stats: https://fslstats.com/16u-aa/games/2024405/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024406@fslstats
@@ -38,7 +38,7 @@ DTSTART:20261011T014500Z
 DTEND:20261011T031500Z
 SUMMARY:16U AA: Sask Phantoms 3 – Victoria Hockey Academy 1 (Final)
 LOCATION:Aberdeen Recreation Complex
-DESCRIPTION:FSL 16U AA game #859. Stats: https://replay88.github.io/16u-aa/games/2024406/
+DESCRIPTION:FSL 16U AA game #859. Stats: https://fslstats.com/16u-aa/games/2024406/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024408@fslstats
@@ -47,7 +47,7 @@ DTSTART:20261011T143000Z
 DTEND:20261011T160000Z
 SUMMARY:16U AA: Victoria Hockey Academy 0 – Angels Pro Hockey 3 (Final)
 LOCATION:Aberdeen Recreation Complex
-DESCRIPTION:FSL 16U AA game #793. Stats: https://replay88.github.io/16u-aa/games/2024408/
+DESCRIPTION:FSL 16U AA game #793. Stats: https://fslstats.com/16u-aa/games/2024408/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024409@fslstats
@@ -56,7 +56,7 @@ DTSTART:20261011T190000Z
 DTEND:20261011T203000Z
 SUMMARY:16U AA: Sask Phantoms 0 – Victoria Hockey Academy 5 (Final)
 LOCATION:Aberdeen Recreation Complex
-DESCRIPTION:FSL 16U AA game #862. Stats: https://replay88.github.io/16u-aa/games/2024409/
+DESCRIPTION:FSL 16U AA game #862. Stats: https://fslstats.com/16u-aa/games/2024409/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024418@fslstats
@@ -65,7 +65,7 @@ DTSTART:20261030T200000Z
 DTEND:20261030T213000Z
 SUMMARY:16U AA: Calgary Glaciers 1 – Victoria Hockey Academy 3 (Final)
 LOCATION:SLS Centre - Totem 2
-DESCRIPTION:FSL 16U AA game #824. Stats: https://replay88.github.io/16u-aa/games/2024418/
+DESCRIPTION:FSL 16U AA game #824. Stats: https://fslstats.com/16u-aa/games/2024418/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024419@fslstats
@@ -74,7 +74,7 @@ DTSTART:20261031T023000Z
 DTEND:20261031T040000Z
 SUMMARY:16U AA: Calgary Phoenix 2 – Victoria Hockey Academy 3 (Final)
 LOCATION:SLS Centre - Totem 2
-DESCRIPTION:FSL 16U AA game #844. Stats: https://replay88.github.io/16u-aa/games/2024419/
+DESCRIPTION:FSL 16U AA game #844. Stats: https://fslstats.com/16u-aa/games/2024419/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024420@fslstats
@@ -83,7 +83,7 @@ DTSTART:20261031T184500Z
 DTEND:20261031T201500Z
 SUMMARY:16U AA: Victoria Hockey Academy 5 – Calgary Phoenix 4 (Final)
 LOCATION:SLS Centre - Totem 2
-DESCRIPTION:FSL 16U AA game #845. Stats: https://replay88.github.io/16u-aa/games/2024420/
+DESCRIPTION:FSL 16U AA game #845. Stats: https://fslstats.com/16u-aa/games/2024420/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024421@fslstats
@@ -92,7 +92,7 @@ DTSTART:20261101T021500Z
 DTEND:20261101T034500Z
 SUMMARY:16U AA: Victoria Hockey Academy 2 – Calgary Glaciers 4 (Final)
 LOCATION:SLS Centre - Totem 2
-DESCRIPTION:FSL 16U AA game #825. Stats: https://replay88.github.io/16u-aa/games/2024421/
+DESCRIPTION:FSL 16U AA game #825. Stats: https://fslstats.com/16u-aa/games/2024421/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024422@fslstats
@@ -101,7 +101,7 @@ DTSTART:20261106T163000Z
 DTEND:20261106T180000Z
 SUMMARY:16U AA: Victoria Hockey Academy 0 – Manitoba Mavericks 1 (Final)
 LOCATION:Seven Oaks Arena - Blue
-DESCRIPTION:FSL 16U AA game #850. Stats: https://replay88.github.io/16u-aa/games/2024422/
+DESCRIPTION:FSL 16U AA game #850. Stats: https://fslstats.com/16u-aa/games/2024422/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024424@fslstats
@@ -110,7 +110,7 @@ DTSTART:20261106T213000Z
 DTEND:20261106T230000Z
 SUMMARY:16U AA: Manitoba Mavericks 11 – Victoria Hockey Academy 0 (Final)
 LOCATION:Seven Oaks Arena - Blue
-DESCRIPTION:FSL 16U AA game #798. Stats: https://replay88.github.io/16u-aa/games/2024424/
+DESCRIPTION:FSL 16U AA game #798. Stats: https://fslstats.com/16u-aa/games/2024424/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024427@fslstats
@@ -119,7 +119,7 @@ DTSTART:20261107T191500Z
 DTEND:20261107T204500Z
 SUMMARY:16U AA: Victoria Hockey Academy 0 – Manitoba Mavericks 4 (Final)
 LOCATION:Seven Oaks Arena - Red
-DESCRIPTION:FSL 16U AA game #856. Stats: https://replay88.github.io/16u-aa/games/2024427/
+DESCRIPTION:FSL 16U AA game #856. Stats: https://fslstats.com/16u-aa/games/2024427/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024429@fslstats
@@ -128,7 +128,7 @@ DTSTART:20261108T001500Z
 DTEND:20261108T014500Z
 SUMMARY:16U AA: Angels Pro Hockey 4 – Victoria Hockey Academy 3 (Final)
 LOCATION:Seven Oaks Arena - Red
-DESCRIPTION:FSL 16U AA game #799. Stats: https://replay88.github.io/16u-aa/games/2024429/
+DESCRIPTION:FSL 16U AA game #799. Stats: https://fslstats.com/16u-aa/games/2024429/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024437@fslstats
@@ -137,7 +137,7 @@ DTSTART:20261128T020000Z
 DTEND:20261128T033000Z
 SUMMARY:16U AA: Manitoba Mavericks 4 – Victoria Hockey Academy 0 (Final)
 LOCATION:Planet Ice - Total Sport Entertainment (Ice 4)
-DESCRIPTION:FSL 16U AA game #869. Stats: https://replay88.github.io/16u-aa/games/2024437/
+DESCRIPTION:FSL 16U AA game #869. Stats: https://fslstats.com/16u-aa/games/2024437/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024439@fslstats
@@ -146,7 +146,7 @@ DTSTART:20261128T233000Z
 DTEND:20261129T010000Z
 SUMMARY:16U AA: Manitoba Mavericks 7 – Victoria Hockey Academy 2 (Final)
 LOCATION:Richmond Olympic Oval - North
-DESCRIPTION:FSL 16U AA game #867. Stats: https://replay88.github.io/16u-aa/games/2024439/
+DESCRIPTION:FSL 16U AA game #867. Stats: https://fslstats.com/16u-aa/games/2024439/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024440@fslstats
@@ -155,7 +155,7 @@ DTSTART:20261129T150000Z
 DTEND:20261129T163000Z
 SUMMARY:16U AA: Victoria Hockey Academy 1 – Manitoba Mavericks 6 (Final)
 LOCATION:Richmond Olympic Oval - North
-DESCRIPTION:FSL 16U AA game #868. Stats: https://replay88.github.io/16u-aa/games/2024440/
+DESCRIPTION:FSL 16U AA game #868. Stats: https://fslstats.com/16u-aa/games/2024440/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024444@fslstats
@@ -164,7 +164,7 @@ DTSTART:20261205T020000Z
 DTEND:20261205T033000Z
 SUMMARY:16U AA: Sask Phantoms at Victoria Hockey Academy
 LOCATION:Planet Ice - Total Sport Entertainment (Ice 4)
-DESCRIPTION:FSL 16U AA game #863. Stats: https://replay88.github.io/16u-aa/games/2024444/
+DESCRIPTION:FSL 16U AA game #863. Stats: https://fslstats.com/16u-aa/games/2024444/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024441@fslstats
@@ -173,7 +173,7 @@ DTSTART:20261205T204500Z
 DTEND:20261205T221500Z
 SUMMARY:16U AA: Victoria Hockey Academy at Sask Phantoms
 LOCATION:Richmond Olympic Oval - North
-DESCRIPTION:FSL 16U AA game #864. Stats: https://replay88.github.io/16u-aa/games/2024441/
+DESCRIPTION:FSL 16U AA game #864. Stats: https://fslstats.com/16u-aa/games/2024441/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024442@fslstats
@@ -182,7 +182,7 @@ DTSTART:20261206T150000Z
 DTEND:20261206T163000Z
 SUMMARY:16U AA: Victoria Hockey Academy at Sask Phantoms
 LOCATION:Richmond Olympic Oval - North
-DESCRIPTION:FSL 16U AA game #861. Stats: https://replay88.github.io/16u-aa/games/2024442/
+DESCRIPTION:FSL 16U AA game #861. Stats: https://fslstats.com/16u-aa/games/2024442/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104733@fslstats
@@ -191,7 +191,7 @@ DTSTART:20270109T170000Z
 DTEND:20270109T183000Z
 SUMMARY:16U AA: Victoria Hockey Academy at Calgary Phoenix
 LOCATION:The Rinks at Summit Centre West Rink
-DESCRIPTION:FSL 16U AA game #840. Stats: https://replay88.github.io/16u-aa/games/2104733/
+DESCRIPTION:FSL 16U AA game #840. Stats: https://fslstats.com/16u-aa/games/2104733/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104742@fslstats
@@ -200,7 +200,7 @@ DTSTART:20270109T233000Z
 DTEND:20270110T010000Z
 SUMMARY:16U AA: Calgary Phoenix at Victoria Hockey Academy
 LOCATION:The Rinks at Summit Centre West Rink
-DESCRIPTION:FSL 16U AA game #841. Stats: https://replay88.github.io/16u-aa/games/2104742/
+DESCRIPTION:FSL 16U AA game #841. Stats: https://fslstats.com/16u-aa/games/2104742/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104745@fslstats
@@ -209,7 +209,7 @@ DTSTART:20270110T140000Z
 DTEND:20270110T153000Z
 SUMMARY:16U AA: Victoria Hockey Academy at Calgary Phoenix
 LOCATION:The Rinks at Summit Centre West Rink
-DESCRIPTION:FSL 16U AA game #846. Stats: https://replay88.github.io/16u-aa/games/2104745/
+DESCRIPTION:FSL 16U AA game #846. Stats: https://fslstats.com/16u-aa/games/2104745/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104791@fslstats
@@ -218,7 +218,7 @@ DTSTART:20270122T194500Z
 DTEND:20270122T211500Z
 SUMMARY:16U AA: Calgary Phoenix at Victoria Hockey Academy
 LOCATION:Great Plains Arena 2
-DESCRIPTION:FSL 16U AA game #842. Stats: https://replay88.github.io/16u-aa/games/2104791/
+DESCRIPTION:FSL 16U AA game #842. Stats: https://fslstats.com/16u-aa/games/2104791/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104812@fslstats
@@ -227,7 +227,7 @@ DTSTART:20270123T183000Z
 DTEND:20270123T200000Z
 SUMMARY:16U AA: Victoria Hockey Academy at Calgary Phoenix
 LOCATION:Great Plains Arena 2
-DESCRIPTION:FSL 16U AA game #843. Stats: https://replay88.github.io/16u-aa/games/2104812/
+DESCRIPTION:FSL 16U AA game #843. Stats: https://fslstats.com/16u-aa/games/2104812/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104832@fslstats
@@ -236,7 +236,7 @@ DTSTART:20270124T183000Z
 DTEND:20270124T200000Z
 SUMMARY:16U AA: Victoria Hockey Academy at Calgary Glaciers
 LOCATION:Great Plains Arena 1
-DESCRIPTION:FSL 16U AA game #822. Stats: https://replay88.github.io/16u-aa/games/2104832/
+DESCRIPTION:FSL 16U AA game #822. Stats: https://fslstats.com/16u-aa/games/2104832/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104890@fslstats
@@ -245,7 +245,7 @@ DTSTART:20270206T161500Z
 DTEND:20270206T174500Z
 SUMMARY:16U AA: Calgary Glaciers at Victoria Hockey Academy
 LOCATION:Charlie Purdey Arena
-DESCRIPTION:FSL 16U AA game #826. Stats: https://replay88.github.io/16u-aa/games/2104890/
+DESCRIPTION:FSL 16U AA game #826. Stats: https://fslstats.com/16u-aa/games/2104890/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104898@fslstats
@@ -254,7 +254,7 @@ DTSTART:20270207T021500Z
 DTEND:20270207T034500Z
 SUMMARY:16U AA: Calgary Glaciers at Victoria Hockey Academy
 LOCATION:Charlie Purdey Arena
-DESCRIPTION:FSL 16U AA game #823. Stats: https://replay88.github.io/16u-aa/games/2104898/
+DESCRIPTION:FSL 16U AA game #823. Stats: https://fslstats.com/16u-aa/games/2104898/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104902@fslstats
@@ -263,7 +263,7 @@ DTSTART:20270207T171500Z
 DTEND:20270207T184500Z
 SUMMARY:16U AA: Victoria Hockey Academy at Calgary Glaciers
 LOCATION:Charlie Purdey Arena
-DESCRIPTION:FSL 16U AA game #827. Stats: https://replay88.github.io/16u-aa/games/2104902/
+DESCRIPTION:FSL 16U AA game #827. Stats: https://fslstats.com/16u-aa/games/2104902/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104914@fslstats
@@ -272,7 +272,7 @@ DTSTART:20270212T213000Z
 DTEND:20270212T230000Z
 SUMMARY:16U AA: Angels Pro Hockey at Victoria Hockey Academy
 LOCATION:Charlie Purdey Arena
-DESCRIPTION:FSL 16U AA game #796. Stats: https://replay88.github.io/16u-aa/games/2104914/
+DESCRIPTION:FSL 16U AA game #796. Stats: https://fslstats.com/16u-aa/games/2104914/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104923@fslstats
@@ -281,7 +281,7 @@ DTSTART:20270213T023000Z
 DTEND:20270213T040000Z
 SUMMARY:16U AA: Victoria Hockey Academy at Angels Pro Hockey
 LOCATION:Charlie Purdey Arena
-DESCRIPTION:FSL 16U AA game #797. Stats: https://replay88.github.io/16u-aa/games/2104923/
+DESCRIPTION:FSL 16U AA game #797. Stats: https://fslstats.com/16u-aa/games/2104923/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104946@fslstats
@@ -290,6 +290,6 @@ DTSTART:20270214T014500Z
 DTEND:20270214T031500Z
 SUMMARY:16U AA: Victoria Hockey Academy at Angels Pro Hockey
 LOCATION:Charlie Purdey Arena
-DESCRIPTION:FSL 16U AA game #795. Stats: https://replay88.github.io/16u-aa/games/2104946/
+DESCRIPTION:FSL 16U AA game #795. Stats: https://fslstats.com/16u-aa/games/2104946/
 END:VEVENT
 END:VCALENDAR

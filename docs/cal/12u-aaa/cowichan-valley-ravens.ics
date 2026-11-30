@@ -11,7 +11,7 @@ DTSTART:20260911T230000Z
 DTEND:20260912T003000Z
 SUMMARY:12U AAA: Bow Valley Nationals 4 – Cowichan Valley Ravens 0 (Final)
 LOCATION:Cochrane Arena
-DESCRIPTION:FSL 12U AAA game #40. Stats: https://replay88.github.io/12u-aaa/games/2008377/
+DESCRIPTION:FSL 12U AAA game #40. Stats: https://fslstats.com/12u-aaa/games/2008377/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2008383@fslstats
@@ -20,7 +20,7 @@ DTSTART:20260912T170000Z
 DTEND:20260912T183000Z
 SUMMARY:12U AAA: Calgary Glaciers 14 – Cowichan Valley Ravens 0 (Final)
 LOCATION:Father David Bauer Arena
-DESCRIPTION:FSL 12U AAA game #63. Stats: https://replay88.github.io/12u-aaa/games/2008383/
+DESCRIPTION:FSL 12U AAA game #63. Stats: https://fslstats.com/12u-aaa/games/2008383/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2008388@fslstats
@@ -29,7 +29,7 @@ DTSTART:20260912T234500Z
 DTEND:20260913T011500Z
 SUMMARY:12U AAA: Cowichan Valley Ravens 1 – Bow Valley Nationals 5 (Final)
 LOCATION:Father David Bauer Arena
-DESCRIPTION:FSL 12U AAA game #39. Stats: https://replay88.github.io/12u-aaa/games/2008388/
+DESCRIPTION:FSL 12U AAA game #39. Stats: https://fslstats.com/12u-aaa/games/2008388/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2008392@fslstats
@@ -38,7 +38,7 @@ DTSTART:20260913T140000Z
 DTEND:20260913T153000Z
 SUMMARY:12U AAA: Cowichan Valley Ravens 0 – Calgary Glaciers 14 (Final)
 LOCATION:Norma Bush Arena
-DESCRIPTION:FSL 12U AAA game #64. Stats: https://replay88.github.io/12u-aaa/games/2008392/
+DESCRIPTION:FSL 12U AAA game #64. Stats: https://fslstats.com/12u-aaa/games/2008392/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2008407@fslstats
@@ -47,7 +47,7 @@ DTSTART:20260918T234500Z
 DTEND:20260919T011500Z
 SUMMARY:12U AAA: Langley Leafs 1 – Cowichan Valley Ravens 4 (Final)
 LOCATION:The Rinks at Summit Centre West Rink
-DESCRIPTION:FSL 12U AAA game #94. Stats: https://replay88.github.io/12u-aaa/games/2008407/
+DESCRIPTION:FSL 12U AAA game #94. Stats: https://fslstats.com/12u-aaa/games/2008407/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2008415@fslstats
@@ -56,7 +56,7 @@ DTSTART:20260919T144500Z
 DTEND:20260919T161500Z
 SUMMARY:12U AAA: Cowichan Valley Ravens 3 – Vancouver Aeros 8 (Final)
 LOCATION:The Rinks at Summit Centre East Rink
-DESCRIPTION:FSL 12U AAA game #101. Stats: https://replay88.github.io/12u-aaa/games/2008415/
+DESCRIPTION:FSL 12U AAA game #101. Stats: https://fslstats.com/12u-aaa/games/2008415/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2008427@fslstats
@@ -65,7 +65,7 @@ DTSTART:20260920T003000Z
 DTEND:20260920T020000Z
 SUMMARY:12U AAA: Cowichan Valley Ravens 4 – Langley Leafs 6 (Final)
 LOCATION:The Rinks at Summit Centre West Rink
-DESCRIPTION:FSL 12U AAA game #93. Stats: https://replay88.github.io/12u-aaa/games/2008427/
+DESCRIPTION:FSL 12U AAA game #93. Stats: https://fslstats.com/12u-aaa/games/2008427/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2008438@fslstats
@@ -74,7 +74,7 @@ DTSTART:20260920T190000Z
 DTEND:20260920T203000Z
 SUMMARY:12U AAA: Vancouver Aeros 11 – Cowichan Valley Ravens 3 (Final)
 LOCATION:The Rinks at Summit Centre West Rink
-DESCRIPTION:FSL 12U AAA game #102. Stats: https://replay88.github.io/12u-aaa/games/2008438/
+DESCRIPTION:FSL 12U AAA game #102. Stats: https://fslstats.com/12u-aaa/games/2008438/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018038@fslstats
@@ -83,7 +83,7 @@ DTSTART:20261010T013000Z
 DTEND:20261010T030000Z
 SUMMARY:12U AAA: Vancouver Aeros 6 – Cowichan Valley Ravens 0 (Final)
 LOCATION:Charlie Purdey Arena
-DESCRIPTION:FSL 12U AAA game #103. Stats: https://replay88.github.io/12u-aaa/games/2018038/
+DESCRIPTION:FSL 12U AAA game #103. Stats: https://fslstats.com/12u-aaa/games/2018038/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018045@fslstats
@@ -92,7 +92,7 @@ DTSTART:20261010T160000Z
 DTEND:20261010T173000Z
 SUMMARY:12U AAA: Cowichan Valley Ravens 0 – Vancouver Aeros 13 (Final)
 LOCATION:Charlie Purdey Arena
-DESCRIPTION:FSL 12U AAA game #104. Stats: https://replay88.github.io/12u-aaa/games/2018045/
+DESCRIPTION:FSL 12U AAA game #104. Stats: https://fslstats.com/12u-aaa/games/2018045/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018056@fslstats
@@ -101,7 +101,7 @@ DTSTART:20261010T234500Z
 DTEND:20261011T011500Z
 SUMMARY:12U AAA: Cowichan Valley Ravens 3 – Langley Leafs 6 (Final)
 LOCATION:Charlie Purdey Arena
-DESCRIPTION:FSL 12U AAA game #95. Stats: https://replay88.github.io/12u-aaa/games/2018056/
+DESCRIPTION:FSL 12U AAA game #95. Stats: https://fslstats.com/12u-aaa/games/2018056/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018069@fslstats
@@ -110,7 +110,7 @@ DTSTART:20261011T173000Z
 DTEND:20261011T190000Z
 SUMMARY:12U AAA: Langley Leafs 5 – Cowichan Valley Ravens 4 (Final)
 LOCATION:Charlie Purdey Arena
-DESCRIPTION:FSL 12U AAA game #96. Stats: https://replay88.github.io/12u-aaa/games/2018069/
+DESCRIPTION:FSL 12U AAA game #96. Stats: https://fslstats.com/12u-aaa/games/2018069/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018674@fslstats
@@ -119,7 +119,7 @@ DTSTART:20261107T000000Z
 DTEND:20261107T013000Z
 SUMMARY:12U AAA: Angels Pro Hockey 5 – Cowichan Valley Ravens 6 (Final)
 LOCATION:Charlie Purdey Arena
-DESCRIPTION:FSL 12U AAA game #10. Stats: https://replay88.github.io/12u-aaa/games/2018674/
+DESCRIPTION:FSL 12U AAA game #10. Stats: https://fslstats.com/12u-aaa/games/2018674/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018682@fslstats
@@ -128,7 +128,7 @@ DTSTART:20261107T143000Z
 DTEND:20261107T160000Z
 SUMMARY:12U AAA: Jr. Ooks 10 – Cowichan Valley Ravens 2 (Final)
 LOCATION:Charlie Purdey Arena
-DESCRIPTION:FSL 12U AAA game #29. Stats: https://replay88.github.io/12u-aaa/games/2018682/
+DESCRIPTION:FSL 12U AAA game #29. Stats: https://fslstats.com/12u-aaa/games/2018682/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018677@fslstats
@@ -137,7 +137,7 @@ DTSTART:20261108T014500Z
 DTEND:20261108T031500Z
 SUMMARY:12U AAA: Cowichan Valley Ravens 6 – Angels Pro Hockey 0 (Final)
 LOCATION:Charlie Purdey Arena
-DESCRIPTION:FSL 12U AAA game #118. Stats: https://replay88.github.io/12u-aaa/games/2018677/
+DESCRIPTION:FSL 12U AAA game #118. Stats: https://fslstats.com/12u-aaa/games/2018677/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018721@fslstats
@@ -146,7 +146,7 @@ DTSTART:20261113T234500Z
 DTEND:20261114T011500Z
 SUMMARY:12U AAA: Cowichan Valley Ravens 1 – Jr. Rustlers 4 (Final)
 LOCATION:Servus Sports Centre Robert B. Holmes Arena
-DESCRIPTION:FSL 12U AAA game #89. Stats: https://replay88.github.io/12u-aaa/games/2018721/
+DESCRIPTION:FSL 12U AAA game #89. Stats: https://fslstats.com/12u-aaa/games/2018721/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018724@fslstats
@@ -155,7 +155,7 @@ DTSTART:20261114T140000Z
 DTEND:20261114T153000Z
 SUMMARY:12U AAA: Jr. Rustlers 2 – Cowichan Valley Ravens 1 (Final)
 LOCATION:Servus Sports Centre Robert B. Holmes Arena
-DESCRIPTION:FSL 12U AAA game #90. Stats: https://replay88.github.io/12u-aaa/games/2018724/
+DESCRIPTION:FSL 12U AAA game #90. Stats: https://fslstats.com/12u-aaa/games/2018724/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018742@fslstats
@@ -164,7 +164,7 @@ DTSTART:20261115T000000Z
 DTEND:20261115T013000Z
 SUMMARY:12U AAA: Sask Phantoms 1 – Cowichan Valley Ravens 2 (Final)
 LOCATION:Servus Sports Centre Robert B. Holmes Arena
-DESCRIPTION:FSL 12U AAA game #97. Stats: https://replay88.github.io/12u-aaa/games/2018742/
+DESCRIPTION:FSL 12U AAA game #97. Stats: https://fslstats.com/12u-aaa/games/2018742/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018747@fslstats
@@ -173,7 +173,7 @@ DTSTART:20261115T140000Z
 DTEND:20261115T153000Z
 SUMMARY:12U AAA: Cowichan Valley Ravens 1 – Sask Phantoms 5 (Final)
 LOCATION:Servus Sports Centre Robert B. Holmes Arena
-DESCRIPTION:FSL 12U AAA game #98. Stats: https://replay88.github.io/12u-aaa/games/2018747/
+DESCRIPTION:FSL 12U AAA game #98. Stats: https://fslstats.com/12u-aaa/games/2018747/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018805@fslstats
@@ -182,7 +182,7 @@ DTSTART:20261205T021500Z
 DTEND:20261205T034500Z
 SUMMARY:12U AAA: Jr. Rustlers at Cowichan Valley Ravens
 LOCATION:Charlie Purdey Arena
-DESCRIPTION:FSL 12U AAA game #91. Stats: https://replay88.github.io/12u-aaa/games/2018805/
+DESCRIPTION:FSL 12U AAA game #91. Stats: https://fslstats.com/12u-aaa/games/2018805/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018811@fslstats
@@ -191,7 +191,7 @@ DTSTART:20261205T154500Z
 DTEND:20261205T171500Z
 SUMMARY:12U AAA: Cowichan Valley Ravens at Jr. Rustlers
 LOCATION:Charlie Purdey Arena
-DESCRIPTION:FSL 12U AAA game #92. Stats: https://replay88.github.io/12u-aaa/games/2018811/
+DESCRIPTION:FSL 12U AAA game #92. Stats: https://fslstats.com/12u-aaa/games/2018811/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018817@fslstats
@@ -200,7 +200,7 @@ DTSTART:20261205T201500Z
 DTEND:20261205T214500Z
 SUMMARY:12U AAA: Cowichan Valley Ravens at Sask Phantoms
 LOCATION:Charlie Purdey Arena
-DESCRIPTION:FSL 12U AAA game #99. Stats: https://replay88.github.io/12u-aaa/games/2018817/
+DESCRIPTION:FSL 12U AAA game #99. Stats: https://fslstats.com/12u-aaa/games/2018817/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018831@fslstats
@@ -209,7 +209,7 @@ DTSTART:20261206T193000Z
 DTEND:20261206T210000Z
 SUMMARY:12U AAA: Sask Phantoms at Cowichan Valley Ravens
 LOCATION:Charlie Purdey Arena
-DESCRIPTION:FSL 12U AAA game #100. Stats: https://replay88.github.io/12u-aaa/games/2018831/
+DESCRIPTION:FSL 12U AAA game #100. Stats: https://fslstats.com/12u-aaa/games/2018831/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104884@fslstats
@@ -218,7 +218,7 @@ DTSTART:20270205T231500Z
 DTEND:20270206T004500Z
 SUMMARY:12U AAA: Bow Valley Nationals at Cowichan Valley Ravens
 LOCATION:Charlie Purdey Arena
-DESCRIPTION:FSL 12U AAA game #37. Stats: https://replay88.github.io/12u-aaa/games/2104884/
+DESCRIPTION:FSL 12U AAA game #37. Stats: https://fslstats.com/12u-aaa/games/2104884/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104889@fslstats
@@ -227,7 +227,7 @@ DTSTART:20270206T140000Z
 DTEND:20270206T153000Z
 SUMMARY:12U AAA: Cowichan Valley Ravens at Bow Valley Nationals
 LOCATION:Charlie Purdey Arena
-DESCRIPTION:FSL 12U AAA game #38. Stats: https://replay88.github.io/12u-aaa/games/2104889/
+DESCRIPTION:FSL 12U AAA game #38. Stats: https://fslstats.com/12u-aaa/games/2104889/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104894@fslstats
@@ -236,7 +236,7 @@ DTSTART:20270206T223000Z
 DTEND:20270207T000000Z
 SUMMARY:12U AAA: Cowichan Valley Ravens at Calgary Glaciers
 LOCATION:Charlie Purdey Arena
-DESCRIPTION:FSL 12U AAA game #61. Stats: https://replay88.github.io/12u-aaa/games/2104894/
+DESCRIPTION:FSL 12U AAA game #61. Stats: https://fslstats.com/12u-aaa/games/2104894/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104901@fslstats
@@ -245,7 +245,7 @@ DTSTART:20270207T150000Z
 DTEND:20270207T163000Z
 SUMMARY:12U AAA: Calgary Glaciers at Cowichan Valley Ravens
 LOCATION:Charlie Purdey Arena
-DESCRIPTION:FSL 12U AAA game #62. Stats: https://replay88.github.io/12u-aaa/games/2104901/
+DESCRIPTION:FSL 12U AAA game #62. Stats: https://fslstats.com/12u-aaa/games/2104901/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104964@fslstats
@@ -254,7 +254,7 @@ DTSTART:20270219T221500Z
 DTEND:20270219T234500Z
 SUMMARY:12U AAA: Cowichan Valley Ravens at Jr. Ooks
 LOCATION:Silent Ice Center - Hatch Co. Arena
-DESCRIPTION:FSL 12U AAA game #88. Stats: https://replay88.github.io/12u-aaa/games/2104964/
+DESCRIPTION:FSL 12U AAA game #88. Stats: https://fslstats.com/12u-aaa/games/2104964/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104973@fslstats
@@ -263,7 +263,7 @@ DTSTART:20270220T151500Z
 DTEND:20270220T164500Z
 SUMMARY:12U AAA: Cowichan Valley Ravens at Angels Pro Hockey
 LOCATION:Silent Ice Center - Hatch Co. Arena
-DESCRIPTION:FSL 12U AAA game #11. Stats: https://replay88.github.io/12u-aaa/games/2104973/
+DESCRIPTION:FSL 12U AAA game #11. Stats: https://fslstats.com/12u-aaa/games/2104973/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104980@fslstats
@@ -272,7 +272,7 @@ DTSTART:20270220T221500Z
 DTEND:20270220T234500Z
 SUMMARY:12U AAA: Jr. Ooks at Cowichan Valley Ravens
 LOCATION:Silent Ice Center - Hatch Co. Arena
-DESCRIPTION:FSL 12U AAA game #87. Stats: https://replay88.github.io/12u-aaa/games/2104980/
+DESCRIPTION:FSL 12U AAA game #87. Stats: https://fslstats.com/12u-aaa/games/2104980/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104986@fslstats
@@ -281,7 +281,7 @@ DTSTART:20270221T141500Z
 DTEND:20270221T154500Z
 SUMMARY:12U AAA: Angels Pro Hockey at Cowichan Valley Ravens
 LOCATION:Oliver Arena
-DESCRIPTION:FSL 12U AAA game #12. Stats: https://replay88.github.io/12u-aaa/games/2104986/
+DESCRIPTION:FSL 12U AAA game #12. Stats: https://fslstats.com/12u-aaa/games/2104986/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018701@fslstats
@@ -290,6 +290,6 @@ DTSTART:20270601T060000Z
 DTEND:20270601T073000Z
 SUMMARY:12U AAA: Cowichan Valley Ravens at Jr. Ooks
 LOCATION:
-DESCRIPTION:FSL 12U AAA game #86. Stats: https://replay88.github.io/12u-aaa/games/2018701/
+DESCRIPTION:FSL 12U AAA game #86. Stats: https://fslstats.com/12u-aaa/games/2018701/
 END:VEVENT
 END:VCALENDAR

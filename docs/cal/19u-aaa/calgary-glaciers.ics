@@ -11,7 +11,7 @@ DTSTART:20261003T011500Z
 DTEND:20261003T024500Z
 SUMMARY:19U AAA: Calgary Glaciers 0 – Sask Phantoms 8 (Final)
 LOCATION:Aberdeen Recreation Complex
-DESCRIPTION:FSL 19U AAA game #731. Stats: https://replay88.github.io/19u-aaa/games/2018006/
+DESCRIPTION:FSL 19U AAA game #731. Stats: https://fslstats.com/19u-aaa/games/2018006/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018016@fslstats
@@ -20,7 +20,7 @@ DTSTART:20261003T200000Z
 DTEND:20261003T213000Z
 SUMMARY:19U AAA: Calgary Glaciers 1 – Sask Phantoms 8 (Final)
 LOCATION:Aberdeen Recreation Complex
-DESCRIPTION:FSL 19U AAA game #732. Stats: https://replay88.github.io/19u-aaa/games/2018016/
+DESCRIPTION:FSL 19U AAA game #732. Stats: https://fslstats.com/19u-aaa/games/2018016/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018025@fslstats
@@ -29,7 +29,7 @@ DTSTART:20261004T160000Z
 DTEND:20261004T173000Z
 SUMMARY:19U AAA: Sask Phantoms 6 – Calgary Glaciers 2 (Final)
 LOCATION:Aberdeen Recreation Complex
-DESCRIPTION:FSL 19U AAA game #733. Stats: https://replay88.github.io/19u-aaa/games/2018025/
+DESCRIPTION:FSL 19U AAA game #733. Stats: https://fslstats.com/19u-aaa/games/2018025/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018036@fslstats
@@ -38,7 +38,7 @@ DTSTART:20261010T003000Z
 DTEND:20261010T020000Z
 SUMMARY:19U AAA: Calgary Glaciers 2 – Langley Leafs 9 (Final)
 LOCATION:Canmore Recreation Centre Thelma Crowe
-DESCRIPTION:FSL 19U AAA game #721. Stats: https://replay88.github.io/19u-aaa/games/2018036/
+DESCRIPTION:FSL 19U AAA game #721. Stats: https://fslstats.com/19u-aaa/games/2018036/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018063@fslstats
@@ -47,7 +47,7 @@ DTSTART:20261011T141500Z
 DTEND:20261011T154500Z
 SUMMARY:19U AAA: Langley Leafs 9 – Calgary Glaciers 4 (Final)
 LOCATION:Canmore Recreation Centre Thelma Crowe
-DESCRIPTION:FSL 19U AAA game #722. Stats: https://replay88.github.io/19u-aaa/games/2018063/
+DESCRIPTION:FSL 19U AAA game #722. Stats: https://fslstats.com/19u-aaa/games/2018063/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018115@fslstats
@@ -56,7 +56,7 @@ DTSTART:20261024T153000Z
 DTEND:20261024T170000Z
 SUMMARY:19U AAA: Calgary Glaciers 0 – Purcell Collegiate- Gold 15 (Final)
 LOCATION:Kimberley Civic Centre
-DESCRIPTION:FSL 19U AAA game #709. Stats: https://replay88.github.io/19u-aaa/games/2018115/
+DESCRIPTION:FSL 19U AAA game #709. Stats: https://fslstats.com/19u-aaa/games/2018115/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018133@fslstats
@@ -65,7 +65,7 @@ DTSTART:20261025T190000Z
 DTEND:20261025T203000Z
 SUMMARY:19U AAA: Purcell Collegiate- Green 11 – Calgary Glaciers 0 (Final)
 LOCATION:Kimberley Civic Centre
-DESCRIPTION:FSL 19U AAA game #730. Stats: https://replay88.github.io/19u-aaa/games/2018133/
+DESCRIPTION:FSL 19U AAA game #730. Stats: https://fslstats.com/19u-aaa/games/2018133/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018690@fslstats
@@ -74,7 +74,7 @@ DTSTART:20261107T211500Z
 DTEND:20261107T224500Z
 SUMMARY:19U AAA: Bow Valley Nationals 8 – Calgary Glaciers 3 (Final)
 LOCATION:Banff Recreation Centre - Arena 1
-DESCRIPTION:FSL 19U AAA game #697. Stats: https://replay88.github.io/19u-aaa/games/2018690/
+DESCRIPTION:FSL 19U AAA game #697. Stats: https://fslstats.com/19u-aaa/games/2018690/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018706@fslstats
@@ -83,7 +83,7 @@ DTSTART:20261108T190000Z
 DTEND:20261108T203000Z
 SUMMARY:19U AAA: Calgary Glaciers 2 – Bow Valley Nationals 12 (Final)
 LOCATION:Banff Recreation Centre - Arena 1
-DESCRIPTION:FSL 19U AAA game #699. Stats: https://replay88.github.io/19u-aaa/games/2018706/
+DESCRIPTION:FSL 19U AAA game #699. Stats: https://fslstats.com/19u-aaa/games/2018706/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018717@fslstats
@@ -92,7 +92,7 @@ DTSTART:20261113T154500Z
 DTEND:20261113T171500Z
 SUMMARY:19U AAA: Calgary Glaciers 0 – Bow Valley Nationals 9 (Final)
 LOCATION:7 Chiefs Sportsplex & Jim Starlight Centre (2)
-DESCRIPTION:FSL 19U AAA game #701. Stats: https://replay88.github.io/19u-aaa/games/2018717/
+DESCRIPTION:FSL 19U AAA game #701. Stats: https://fslstats.com/19u-aaa/games/2018717/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018763@fslstats
@@ -101,7 +101,7 @@ DTSTART:20261115T191500Z
 DTEND:20261115T204500Z
 SUMMARY:19U AAA: Aurora Hockey Club 5 – Calgary Glaciers 0 (Final)
 LOCATION:7 Chiefs Sportsplex & Jim Starlight Centre (2)
-DESCRIPTION:FSL 19U AAA game #677. Stats: https://replay88.github.io/19u-aaa/games/2018763/
+DESCRIPTION:FSL 19U AAA game #677. Stats: https://fslstats.com/19u-aaa/games/2018763/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018792@fslstats
@@ -110,7 +110,7 @@ DTSTART:20261127T204500Z
 DTEND:20261127T221500Z
 SUMMARY:19U AAA: Jr. Ooks 12 – Calgary Glaciers 1 (Final)
 LOCATION:Morinville Silent Ice Gardens
-DESCRIPTION:FSL 19U AAA game #720. Stats: https://replay88.github.io/19u-aaa/games/2018792/
+DESCRIPTION:FSL 19U AAA game #720. Stats: https://fslstats.com/19u-aaa/games/2018792/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018789@fslstats
@@ -119,7 +119,7 @@ DTSTART:20261129T001500Z
 DTEND:20261129T014500Z
 SUMMARY:19U AAA: Calgary Glaciers 4 – Aurora Hockey Club 5 (Final)
 LOCATION:Silent Ice Center - Hesco Arena
-DESCRIPTION:FSL 19U AAA game #678. Stats: https://replay88.github.io/19u-aaa/games/2018789/
+DESCRIPTION:FSL 19U AAA game #678. Stats: https://fslstats.com/19u-aaa/games/2018789/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104721@fslstats
@@ -128,7 +128,7 @@ DTSTART:20270108T211500Z
 DTEND:20270108T224500Z
 SUMMARY:19U AAA: Bow Valley Nationals at Calgary Glaciers
 LOCATION:Great Plains Arena 1
-DESCRIPTION:FSL 19U AAA game #698. Stats: https://replay88.github.io/19u-aaa/games/2104721/
+DESCRIPTION:FSL 19U AAA game #698. Stats: https://fslstats.com/19u-aaa/games/2104721/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2105013@fslstats
@@ -137,7 +137,7 @@ DTSTART:20270115T211500Z
 DTEND:20270115T224500Z
 SUMMARY:19U AAA: Calgary Glaciers at Bow Valley Nationals
 LOCATION:SLS Centre - Totem 1
-DESCRIPTION:FSL 19U AAA game #700. Stats: https://replay88.github.io/19u-aaa/games/2105013/
+DESCRIPTION:FSL 19U AAA game #700. Stats: https://fslstats.com/19u-aaa/games/2105013/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104788@fslstats
@@ -146,7 +146,7 @@ DTSTART:20270122T143000Z
 DTEND:20270122T160000Z
 SUMMARY:19U AAA: Calgary Glaciers at Purcell Collegiate- Gold
 LOCATION:Kimberley Civic Centre
-DESCRIPTION:FSL 19U AAA game #726. Stats: https://replay88.github.io/19u-aaa/games/2104788/
+DESCRIPTION:FSL 19U AAA game #726. Stats: https://fslstats.com/19u-aaa/games/2104788/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104813@fslstats
@@ -155,7 +155,7 @@ DTSTART:20270123T193000Z
 DTEND:20270123T210000Z
 SUMMARY:19U AAA: Purcell Collegiate- Gold at Calgary Glaciers
 LOCATION:Kimberley Civic Centre
-DESCRIPTION:FSL 19U AAA game #725. Stats: https://replay88.github.io/19u-aaa/games/2104813/
+DESCRIPTION:FSL 19U AAA game #725. Stats: https://fslstats.com/19u-aaa/games/2104813/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104830@fslstats
@@ -164,7 +164,7 @@ DTSTART:20270124T170000Z
 DTEND:20270124T183000Z
 SUMMARY:19U AAA: Purcell Collegiate- Green at Calgary Glaciers
 LOCATION:Kimberley Civic Centre
-DESCRIPTION:FSL 19U AAA game #729. Stats: https://replay88.github.io/19u-aaa/games/2104830/
+DESCRIPTION:FSL 19U AAA game #729. Stats: https://fslstats.com/19u-aaa/games/2104830/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104911@fslstats
@@ -173,7 +173,7 @@ DTSTART:20270212T193000Z
 DTEND:20270212T210000Z
 SUMMARY:19U AAA: Sask Phantoms at Calgary Glaciers
 LOCATION:Planet Ice - Total Sport Entertainment (Ice 4)
-DESCRIPTION:FSL 19U AAA game #763. Stats: https://replay88.github.io/19u-aaa/games/2104911/
+DESCRIPTION:FSL 19U AAA game #763. Stats: https://fslstats.com/19u-aaa/games/2104911/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104939@fslstats
@@ -182,7 +182,7 @@ DTSTART:20270213T213000Z
 DTEND:20270213T230000Z
 SUMMARY:19U AAA: Calgary Glaciers at Langley Leafs
 LOCATION:The Rinks at Summit Centre West Rink
-DESCRIPTION:FSL 19U AAA game #728. Stats: https://replay88.github.io/19u-aaa/games/2104939/
+DESCRIPTION:FSL 19U AAA game #728. Stats: https://fslstats.com/19u-aaa/games/2104939/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104956@fslstats
@@ -191,7 +191,7 @@ DTSTART:20270214T164500Z
 DTEND:20270214T181500Z
 SUMMARY:19U AAA: Purcell Collegiate- Gold at Calgary Glaciers
 LOCATION:Planet Ice - Total Sport Entertainment (Ice 4)
-DESCRIPTION:FSL 19U AAA game #723. Stats: https://replay88.github.io/19u-aaa/games/2104956/
+DESCRIPTION:FSL 19U AAA game #723. Stats: https://fslstats.com/19u-aaa/games/2104956/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104963@fslstats
@@ -200,7 +200,7 @@ DTSTART:20270219T194500Z
 DTEND:20270219T211500Z
 SUMMARY:19U AAA: Calgary Glaciers at Jr. Ooks
 LOCATION:Silent Ice Center - Hatch Co. Arena
-DESCRIPTION:FSL 19U AAA game #719. Stats: https://replay88.github.io/19u-aaa/games/2104963/
+DESCRIPTION:FSL 19U AAA game #719. Stats: https://fslstats.com/19u-aaa/games/2104963/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104985@fslstats
@@ -209,7 +209,7 @@ DTSTART:20270221T023000Z
 DTEND:20270221T040000Z
 SUMMARY:19U AAA: Jr. Ooks at Calgary Glaciers
 LOCATION:Silent Ice Center - Hesco Arena
-DESCRIPTION:FSL 19U AAA game #718. Stats: https://replay88.github.io/19u-aaa/games/2104985/
+DESCRIPTION:FSL 19U AAA game #718. Stats: https://fslstats.com/19u-aaa/games/2104985/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104991@fslstats
@@ -218,6 +218,6 @@ DTSTART:20270221T170000Z
 DTEND:20270221T183000Z
 SUMMARY:19U AAA: Calgary Glaciers at Aurora Hockey Club
 LOCATION:Silent Ice Center - Hatch Co. Arena
-DESCRIPTION:FSL 19U AAA game #676. Stats: https://replay88.github.io/19u-aaa/games/2104991/
+DESCRIPTION:FSL 19U AAA game #676. Stats: https://fslstats.com/19u-aaa/games/2104991/
 END:VEVENT
 END:VCALENDAR

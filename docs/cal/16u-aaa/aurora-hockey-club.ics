@@ -11,7 +11,7 @@ DTSTART:20260918T180000Z
 DTEND:20260918T193000Z
 SUMMARY:16U AAA: Purcell Collegiate 8 – Aurora Hockey Club 2 (Final)
 LOCATION:SLS Centre - Totem 2
-DESCRIPTION:FSL 16U AAA game #544. Stats: https://replay88.github.io/16u-aaa/games/2008399/
+DESCRIPTION:FSL 16U AAA game #544. Stats: https://fslstats.com/16u-aaa/games/2008399/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2008410@fslstats
@@ -20,7 +20,7 @@ DTSTART:20260919T013000Z
 DTEND:20260919T030000Z
 SUMMARY:16U AAA: Aurora Hockey Club 0 – Bow Valley Nationals 3 (Final)
 LOCATION:SLS Centre - Totem 2
-DESCRIPTION:FSL 16U AAA game #529. Stats: https://replay88.github.io/16u-aaa/games/2008410/
+DESCRIPTION:FSL 16U AAA game #529. Stats: https://fslstats.com/16u-aaa/games/2008410/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2008419@fslstats
@@ -29,7 +29,7 @@ DTSTART:20260919T164500Z
 DTEND:20260919T181500Z
 SUMMARY:16U AAA: Calgary Glaciers 5 – Aurora Hockey Club 1 (Final)
 LOCATION:SLS Centre - Totem 2
-DESCRIPTION:FSL 16U AAA game #531. Stats: https://replay88.github.io/16u-aaa/games/2008419/
+DESCRIPTION:FSL 16U AAA game #531. Stats: https://fslstats.com/16u-aaa/games/2008419/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2008436@fslstats
@@ -38,7 +38,7 @@ DTSTART:20260920T164500Z
 DTEND:20260920T181500Z
 SUMMARY:16U AAA: Aurora Hockey Club 4 – Calgary Glaciers 5 (Final)
 LOCATION:SLS Centre - Totem 2
-DESCRIPTION:FSL 16U AAA game #532. Stats: https://replay88.github.io/16u-aaa/games/2008436/
+DESCRIPTION:FSL 16U AAA game #532. Stats: https://fslstats.com/16u-aaa/games/2008436/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018074@fslstats
@@ -47,7 +47,7 @@ DTSTART:20261016T170000Z
 DTEND:20261016T183000Z
 SUMMARY:16U AAA: Vancouver Aeros 2 – Aurora Hockey Club 0 (Final)
 LOCATION:Silent Ice Center - Hatch Co. Arena
-DESCRIPTION:FSL 16U AAA game #553. Stats: https://replay88.github.io/16u-aaa/games/2018074/
+DESCRIPTION:FSL 16U AAA game #553. Stats: https://fslstats.com/16u-aaa/games/2018074/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018083@fslstats
@@ -56,7 +56,7 @@ DTSTART:20261017T023000Z
 DTEND:20261017T040000Z
 SUMMARY:16U AAA: Langley Leafs 4 – Aurora Hockey Club 2 (Final)
 LOCATION:Silent Ice Center - Hesco Arena
-DESCRIPTION:FSL 16U AAA game #542. Stats: https://replay88.github.io/16u-aaa/games/2018083/
+DESCRIPTION:FSL 16U AAA game #542. Stats: https://fslstats.com/16u-aaa/games/2018083/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018085@fslstats
@@ -65,7 +65,7 @@ DTSTART:20261017T180000Z
 DTEND:20261017T193000Z
 SUMMARY:16U AAA: Aurora Hockey Club 1 – Tri City Express 3 (Final)
 LOCATION:Silent Ice Center - Hatch Co. Arena
-DESCRIPTION:FSL 16U AAA game #549. Stats: https://replay88.github.io/16u-aaa/games/2018085/
+DESCRIPTION:FSL 16U AAA game #549. Stats: https://fslstats.com/16u-aaa/games/2018085/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018102@fslstats
@@ -74,7 +74,7 @@ DTSTART:20261018T170000Z
 DTEND:20261018T183000Z
 SUMMARY:16U AAA: Aurora Hockey Club 1 – Vancouver Aeros 4 (Final)
 LOCATION:Silent Ice Center - Hatch Co. Arena
-DESCRIPTION:FSL 16U AAA game #552. Stats: https://replay88.github.io/16u-aaa/games/2018102/
+DESCRIPTION:FSL 16U AAA game #552. Stats: https://fslstats.com/16u-aaa/games/2018102/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024451@fslstats
@@ -83,7 +83,7 @@ DTSTART:20261025T003000Z
 DTEND:20261025T020000Z
 SUMMARY:16U AAA: Aurora Hockey Club 0 – Angels Pro Hockey 2 (Final)
 LOCATION:Silent Ice Center - Hesco Arena
-DESCRIPTION:FSL 16U AAA game #497. Stats: https://replay88.github.io/16u-aaa/games/2024451/
+DESCRIPTION:FSL 16U AAA game #497. Stats: https://fslstats.com/16u-aaa/games/2024451/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024452@fslstats
@@ -92,7 +92,7 @@ DTSTART:20261025T203000Z
 DTEND:20261025T220000Z
 SUMMARY:16U AAA: Angels Pro Hockey 4 – Aurora Hockey Club 3 (Final)
 LOCATION:Silent Ice Center - Hatch Co. Arena
-DESCRIPTION:FSL 16U AAA game #498. Stats: https://replay88.github.io/16u-aaa/games/2024452/
+DESCRIPTION:FSL 16U AAA game #498. Stats: https://fslstats.com/16u-aaa/games/2024452/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018666@fslstats
@@ -101,7 +101,7 @@ DTSTART:20261101T184500Z
 DTEND:20261101T201500Z
 SUMMARY:16U AAA: Jr. Ooks 4 – Aurora Hockey Club 5 (Final)
 LOCATION:Silent Ice Center - Hesco Arena
-DESCRIPTION:FSL 16U AAA game #536. Stats: https://replay88.github.io/16u-aaa/games/2018666/
+DESCRIPTION:FSL 16U AAA game #536. Stats: https://fslstats.com/16u-aaa/games/2018666/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018670@fslstats
@@ -110,7 +110,7 @@ DTSTART:20261106T183000Z
 DTEND:20261106T200000Z
 SUMMARY:16U AAA: Jr. Ooks 2 – Aurora Hockey Club 1 (Final)
 LOCATION:Silent Ice Center - Hatch Co. Arena
-DESCRIPTION:FSL 16U AAA game #538. Stats: https://replay88.github.io/16u-aaa/games/2018670/
+DESCRIPTION:FSL 16U AAA game #538. Stats: https://fslstats.com/16u-aaa/games/2018670/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018713@fslstats
@@ -119,7 +119,7 @@ DTSTART:20261113T194500Z
 DTEND:20261113T211500Z
 SUMMARY:16U AAA: Aurora Hockey Club 1 – Purcell Collegiate 4 (Final)
 LOCATION:7 Chiefs Sportsplex & Jim Starlight Centre (1)
-DESCRIPTION:FSL 16U AAA game #546. Stats: https://replay88.github.io/16u-aaa/games/2018713/
+DESCRIPTION:FSL 16U AAA game #546. Stats: https://fslstats.com/16u-aaa/games/2018713/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018745@fslstats
@@ -128,7 +128,7 @@ DTSTART:20261114T214500Z
 DTEND:20261114T231500Z
 SUMMARY:16U AAA: Aurora Hockey Club 1 – Bow Valley Nationals 2 (Final)
 LOCATION:7 Chiefs Sportsplex & Jim Starlight Centre (1)
-DESCRIPTION:FSL 16U AAA game #588. Stats: https://replay88.github.io/16u-aaa/games/2018745/
+DESCRIPTION:FSL 16U AAA game #588. Stats: https://fslstats.com/16u-aaa/games/2018745/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018753@fslstats
@@ -137,7 +137,7 @@ DTSTART:20261115T141500Z
 DTEND:20261115T154500Z
 SUMMARY:16U AAA: Purcell Collegiate 3 – Aurora Hockey Club 4 (Final)
 LOCATION:7 Chiefs Sportsplex & Jim Starlight Centre (2)
-DESCRIPTION:FSL 16U AAA game #545. Stats: https://replay88.github.io/16u-aaa/games/2018753/
+DESCRIPTION:FSL 16U AAA game #545. Stats: https://fslstats.com/16u-aaa/games/2018753/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024459@fslstats
@@ -146,7 +146,7 @@ DTSTART:20261204T230000Z
 DTEND:20261205T003000Z
 SUMMARY:16U AAA: Sask Phantoms at Aurora Hockey Club
 LOCATION:Lashburn Sportsplex
-DESCRIPTION:FSL 16U AAA game #548. Stats: https://replay88.github.io/16u-aaa/games/2024459/
+DESCRIPTION:FSL 16U AAA game #548. Stats: https://fslstats.com/16u-aaa/games/2024459/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024457@fslstats
@@ -155,7 +155,7 @@ DTSTART:20261205T143000Z
 DTEND:20261205T160000Z
 SUMMARY:16U AAA: Aurora Hockey Club at Jr. Rustlers
 LOCATION:Lashburn Sportsplex
-DESCRIPTION:FSL 16U AAA game #540. Stats: https://replay88.github.io/16u-aaa/games/2024457/
+DESCRIPTION:FSL 16U AAA game #540. Stats: https://fslstats.com/16u-aaa/games/2024457/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2024458@fslstats
@@ -164,7 +164,7 @@ DTSTART:20261205T230000Z
 DTEND:20261206T003000Z
 SUMMARY:16U AAA: Aurora Hockey Club at Sask Phantoms
 LOCATION:Lashburn Sportsplex
-DESCRIPTION:FSL 16U AAA game #547. Stats: https://replay88.github.io/16u-aaa/games/2024458/
+DESCRIPTION:FSL 16U AAA game #547. Stats: https://fslstats.com/16u-aaa/games/2024458/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018798@fslstats
@@ -173,7 +173,7 @@ DTSTART:20261206T143000Z
 DTEND:20261206T160000Z
 SUMMARY:16U AAA: Jr. Rustlers at Aurora Hockey Club
 LOCATION:Lashburn Sportsplex
-DESCRIPTION:FSL 16U AAA game #541. Stats: https://replay88.github.io/16u-aaa/games/2018798/
+DESCRIPTION:FSL 16U AAA game #541. Stats: https://fslstats.com/16u-aaa/games/2018798/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104723@fslstats
@@ -182,7 +182,7 @@ DTSTART:20270108T220000Z
 DTEND:20270108T233000Z
 SUMMARY:16U AAA: Aurora Hockey Club at Jr. Ooks
 LOCATION:Silent Ice Center - Hatch Co. Arena
-DESCRIPTION:FSL 16U AAA game #539. Stats: https://replay88.github.io/16u-aaa/games/2104723/
+DESCRIPTION:FSL 16U AAA game #539. Stats: https://fslstats.com/16u-aaa/games/2104723/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104738@fslstats
@@ -191,7 +191,7 @@ DTSTART:20270109T211500Z
 DTEND:20270109T224500Z
 SUMMARY:16U AAA: Aurora Hockey Club at Angels Pro Hockey
 LOCATION:Downtown Community Arena
-DESCRIPTION:FSL 16U AAA game #502. Stats: https://replay88.github.io/16u-aaa/games/2104738/
+DESCRIPTION:FSL 16U AAA game #502. Stats: https://fslstats.com/16u-aaa/games/2104738/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104786@fslstats
@@ -200,7 +200,7 @@ DTSTART:20270117T224500Z
 DTEND:20270118T001500Z
 SUMMARY:16U AAA: Jr. Ooks at Aurora Hockey Club
 LOCATION:Silent Ice Center - Hatch Co. Arena
-DESCRIPTION:FSL 16U AAA game #560. Stats: https://replay88.github.io/16u-aaa/games/2104786/
+DESCRIPTION:FSL 16U AAA game #560. Stats: https://fslstats.com/16u-aaa/games/2104786/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104834@fslstats
@@ -209,7 +209,7 @@ DTSTART:20270129T184500Z
 DTEND:20270129T201500Z
 SUMMARY:16U AAA: Bow Valley Nationals at Aurora Hockey Club
 LOCATION:SLS Centre - Totem 1
-DESCRIPTION:FSL 16U AAA game #534. Stats: https://replay88.github.io/16u-aaa/games/2104834/
+DESCRIPTION:FSL 16U AAA game #534. Stats: https://fslstats.com/16u-aaa/games/2104834/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104848@fslstats
@@ -218,7 +218,7 @@ DTSTART:20270130T191500Z
 DTEND:20270130T204500Z
 SUMMARY:16U AAA: Purcell Collegiate at Aurora Hockey Club
 LOCATION:Deerfoot Sportsplex
-DESCRIPTION:FSL 16U AAA game #593. Stats: https://replay88.github.io/16u-aaa/games/2104848/
+DESCRIPTION:FSL 16U AAA game #593. Stats: https://fslstats.com/16u-aaa/games/2104848/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104869@fslstats
@@ -227,7 +227,7 @@ DTSTART:20270131T024500Z
 DTEND:20270131T041500Z
 SUMMARY:16U AAA: Aurora Hockey Club at Bow Valley Nationals
 LOCATION:Deerfoot Sportsplex
-DESCRIPTION:FSL 16U AAA game #530. Stats: https://replay88.github.io/16u-aaa/games/2104869/
+DESCRIPTION:FSL 16U AAA game #530. Stats: https://fslstats.com/16u-aaa/games/2104869/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104885@fslstats
@@ -236,7 +236,7 @@ DTSTART:20270206T001500Z
 DTEND:20270206T014500Z
 SUMMARY:16U AAA: Aurora Hockey Club at Jr. Ooks
 LOCATION:Morinville Silent Ice Gardens
-DESCRIPTION:FSL 16U AAA game #535. Stats: https://replay88.github.io/16u-aaa/games/2104885/
+DESCRIPTION:FSL 16U AAA game #535. Stats: https://fslstats.com/16u-aaa/games/2104885/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104891@fslstats
@@ -245,7 +245,7 @@ DTSTART:20270206T201500Z
 DTEND:20270206T214500Z
 SUMMARY:16U AAA: Angels Pro Hockey at Aurora Hockey Club
 LOCATION:Morinville Silent Ice Gardens
-DESCRIPTION:FSL 16U AAA game #499. Stats: https://replay88.github.io/16u-aaa/games/2104891/
+DESCRIPTION:FSL 16U AAA game #499. Stats: https://fslstats.com/16u-aaa/games/2104891/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104913@fslstats
@@ -254,7 +254,7 @@ DTSTART:20270212T194500Z
 DTEND:20270212T211500Z
 SUMMARY:16U AAA: Aurora Hockey Club at Vancouver Aeros
 LOCATION:The Rinks at Summit Centre East Rink
-DESCRIPTION:FSL 16U AAA game #554. Stats: https://replay88.github.io/16u-aaa/games/2104913/
+DESCRIPTION:FSL 16U AAA game #554. Stats: https://fslstats.com/16u-aaa/games/2104913/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104925@fslstats
@@ -263,7 +263,7 @@ DTSTART:20270213T140000Z
 DTEND:20270213T153000Z
 SUMMARY:16U AAA: Tri City Express at Aurora Hockey Club
 LOCATION:The Rinks at Summit Centre West Rink
-DESCRIPTION:FSL 16U AAA game #550. Stats: https://replay88.github.io/16u-aaa/games/2104925/
+DESCRIPTION:FSL 16U AAA game #550. Stats: https://fslstats.com/16u-aaa/games/2104925/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104943@fslstats
@@ -272,7 +272,7 @@ DTSTART:20270214T000000Z
 DTEND:20270214T013000Z
 SUMMARY:16U AAA: Aurora Hockey Club at Langley Leafs
 LOCATION:The Rinks at Summit Centre West Rink
-DESCRIPTION:FSL 16U AAA game #543. Stats: https://replay88.github.io/16u-aaa/games/2104943/
+DESCRIPTION:FSL 16U AAA game #543. Stats: https://fslstats.com/16u-aaa/games/2104943/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104953@fslstats
@@ -281,7 +281,7 @@ DTSTART:20270214T163000Z
 DTEND:20270214T180000Z
 SUMMARY:16U AAA: Tri City Express at Aurora Hockey Club
 LOCATION:The Rinks at Summit Centre West Rink
-DESCRIPTION:FSL 16U AAA game #551. Stats: https://replay88.github.io/16u-aaa/games/2104953/
+DESCRIPTION:FSL 16U AAA game #551. Stats: https://fslstats.com/16u-aaa/games/2104953/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2105011@fslstats
@@ -290,6 +290,6 @@ DTSTART:20270601T060000Z
 DTEND:20270601T073000Z
 SUMMARY:16U AAA: Aurora Hockey Club at Calgary Glaciers
 LOCATION:TBA
-DESCRIPTION:FSL 16U AAA game #533. Stats: https://replay88.github.io/16u-aaa/games/2105011/
+DESCRIPTION:FSL 16U AAA game #533. Stats: https://fslstats.com/16u-aaa/games/2105011/
 END:VEVENT
 END:VCALENDAR

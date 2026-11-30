@@ -11,7 +11,7 @@ DTSTART:20260912T230000Z
 DTEND:20260913T003000Z
 SUMMARY:19U AAA: HTI Stars at Ste Cecile Stallions
 LOCATION:Adie Knox Herman Arena
-DESCRIPTION:FSL 19U AAA game #50000. Stats: https://replay88.github.io/19u-aaa/games/2026715/
+DESCRIPTION:FSL 19U AAA game #50000. Stats: https://fslstats.com/19u-aaa/games/2026715/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2026716@fslstats
@@ -20,7 +20,7 @@ DTSTART:20260913T060000Z
 DTEND:20260913T073000Z
 SUMMARY:19U AAA: HTI Stars at Ste Cecile Stallions
 LOCATION:Windsor Family Credit Union Centre - WFCU Rink
-DESCRIPTION:FSL 19U AAA game #50001. Stats: https://replay88.github.io/19u-aaa/games/2026716/
+DESCRIPTION:FSL 19U AAA game #50001. Stats: https://fslstats.com/19u-aaa/games/2026716/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2026717@fslstats
@@ -29,7 +29,7 @@ DTSTART:20261010T060000Z
 DTEND:20261010T073000Z
 SUMMARY:19U AAA: HTI Stars 16 – LSL Huskies 0 (Final)
 LOCATION:
-DESCRIPTION:FSL 19U AAA game #50002. Stats: https://replay88.github.io/19u-aaa/games/2026717/
+DESCRIPTION:FSL 19U AAA game #50002. Stats: https://fslstats.com/19u-aaa/games/2026717/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2026992@fslstats
@@ -38,7 +38,7 @@ DTSTART:20261011T060000Z
 DTEND:20261011T073000Z
 SUMMARY:19U AAA: HTI Stars 2 – LSL Huskies 0 (Final)
 LOCATION:
-DESCRIPTION:FSL 19U AAA game #50003. Stats: https://replay88.github.io/19u-aaa/games/2026992/
+DESCRIPTION:FSL 19U AAA game #50003. Stats: https://fslstats.com/19u-aaa/games/2026992/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2084307@fslstats
@@ -47,7 +47,7 @@ DTSTART:20261016T223000Z
 DTEND:20261017T000000Z
 SUMMARY:19U AAA: Jr. Ooks 1 – HTI Stars 3 (Final)
 LOCATION:Gemini Sportsplex (Green)
-DESCRIPTION:FSL 19U AAA game #1000. Stats: https://replay88.github.io/19u-aaa/games/2084307/
+DESCRIPTION:FSL 19U AAA game #1000. Stats: https://fslstats.com/19u-aaa/games/2084307/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2084312@fslstats
@@ -56,7 +56,7 @@ DTSTART:20261017T143000Z
 DTEND:20261017T160000Z
 SUMMARY:19U AAA: HTI Stars 3 – Bow Valley Nationals 1 (Final)
 LOCATION:Gemini Sportsplex (Green)
-DESCRIPTION:FSL 19U AAA game #1003. Stats: https://replay88.github.io/19u-aaa/games/2084312/
+DESCRIPTION:FSL 19U AAA game #1003. Stats: https://fslstats.com/19u-aaa/games/2084312/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2084315@fslstats
@@ -65,7 +65,7 @@ DTSTART:20261017T193000Z
 DTEND:20261017T210000Z
 SUMMARY:19U AAA: LSL Huskies 0 – HTI Stars 9 (Final)
 LOCATION:Gemini Sportsplex (Green)
-DESCRIPTION:FSL 19U AAA game #1005. Stats: https://replay88.github.io/19u-aaa/games/2084315/
+DESCRIPTION:FSL 19U AAA game #1005. Stats: https://fslstats.com/19u-aaa/games/2084315/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2084323@fslstats
@@ -74,7 +74,7 @@ DTSTART:20261018T163000Z
 DTEND:20261018T180000Z
 SUMMARY:19U AAA: HTI Stars 6 – L'Indigo Granby 4 (Final)
 LOCATION:Gemini Sportsplex (Green)
-DESCRIPTION:FSL 19U AAA game #1010. Stats: https://replay88.github.io/19u-aaa/games/2084323/
+DESCRIPTION:FSL 19U AAA game #1010. Stats: https://fslstats.com/19u-aaa/games/2084323/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2026993@fslstats
@@ -83,7 +83,7 @@ DTSTART:20261031T060000Z
 DTEND:20261031T073000Z
 SUMMARY:19U AAA: Granby L'Indigo at HTI Stars
 LOCATION:
-DESCRIPTION:FSL 19U AAA game #50004. Stats: https://replay88.github.io/19u-aaa/games/2026993/
+DESCRIPTION:FSL 19U AAA game #50004. Stats: https://fslstats.com/19u-aaa/games/2026993/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2026994@fslstats
@@ -92,7 +92,7 @@ DTSTART:20261101T060000Z
 DTEND:20261101T073000Z
 SUMMARY:19U AAA: Granby L'Indigo at HTI Stars
 LOCATION:
-DESCRIPTION:FSL 19U AAA game #50005. Stats: https://replay88.github.io/19u-aaa/games/2026994/
+DESCRIPTION:FSL 19U AAA game #50005. Stats: https://fslstats.com/19u-aaa/games/2026994/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2026995@fslstats
@@ -101,7 +101,7 @@ DTSTART:20261106T060000Z
 DTEND:20261106T073000Z
 SUMMARY:19U AAA: Victus Academy at HTI Stars
 LOCATION:
-DESCRIPTION:FSL 19U AAA game #50006. Stats: https://replay88.github.io/19u-aaa/games/2026995/
+DESCRIPTION:FSL 19U AAA game #50006. Stats: https://fslstats.com/19u-aaa/games/2026995/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2026996@fslstats
@@ -110,7 +110,7 @@ DTSTART:20261114T060000Z
 DTEND:20261114T073000Z
 SUMMARY:19U AAA: LSL Huskies at HTI Stars
 LOCATION:
-DESCRIPTION:FSL 19U AAA game #50007. Stats: https://replay88.github.io/19u-aaa/games/2026996/
+DESCRIPTION:FSL 19U AAA game #50007. Stats: https://fslstats.com/19u-aaa/games/2026996/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2026997@fslstats
@@ -119,7 +119,7 @@ DTSTART:20261115T060000Z
 DTEND:20261115T073000Z
 SUMMARY:19U AAA: LSL Huskies at HTI Stars
 LOCATION:
-DESCRIPTION:FSL 19U AAA game #50008. Stats: https://replay88.github.io/19u-aaa/games/2026997/
+DESCRIPTION:FSL 19U AAA game #50008. Stats: https://fslstats.com/19u-aaa/games/2026997/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2026998@fslstats
@@ -128,7 +128,7 @@ DTSTART:20261203T190000Z
 DTEND:20261203T203000Z
 SUMMARY:19U AAA: HTI Stars at Victus Academy
 LOCATION:Sportsworld Arena - Gay Lea Rink
-DESCRIPTION:FSL 19U AAA game #50009. Stats: https://replay88.github.io/19u-aaa/games/2026998/
+DESCRIPTION:FSL 19U AAA game #50009. Stats: https://fslstats.com/19u-aaa/games/2026998/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2026999@fslstats
@@ -137,7 +137,7 @@ DTSTART:20270109T060000Z
 DTEND:20270109T073000Z
 SUMMARY:19U AAA: Ste Cecile Stallions at HTI Stars
 LOCATION:
-DESCRIPTION:FSL 19U AAA game #50010. Stats: https://replay88.github.io/19u-aaa/games/2026999/
+DESCRIPTION:FSL 19U AAA game #50010. Stats: https://fslstats.com/19u-aaa/games/2026999/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2027001@fslstats
@@ -146,7 +146,7 @@ DTSTART:20270110T060000Z
 DTEND:20270110T073000Z
 SUMMARY:19U AAA: Ste Cecile Stallions at HTI Stars
 LOCATION:
-DESCRIPTION:FSL 19U AAA game #50011. Stats: https://replay88.github.io/19u-aaa/games/2027001/
+DESCRIPTION:FSL 19U AAA game #50011. Stats: https://fslstats.com/19u-aaa/games/2027001/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2027004@fslstats
@@ -155,7 +155,7 @@ DTSTART:20270112T190000Z
 DTEND:20270112T203000Z
 SUMMARY:19U AAA: HTI Stars at Victus Academy
 LOCATION:Sportsworld Arena - Gay Lea Rink
-DESCRIPTION:FSL 19U AAA game #50012. Stats: https://replay88.github.io/19u-aaa/games/2027004/
+DESCRIPTION:FSL 19U AAA game #50012. Stats: https://fslstats.com/19u-aaa/games/2027004/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2027006@fslstats
@@ -164,7 +164,7 @@ DTSTART:20270123T060000Z
 DTEND:20270123T073000Z
 SUMMARY:19U AAA: HTI Stars at Granby L'Indigo
 LOCATION:
-DESCRIPTION:FSL 19U AAA game #50013. Stats: https://replay88.github.io/19u-aaa/games/2027006/
+DESCRIPTION:FSL 19U AAA game #50013. Stats: https://fslstats.com/19u-aaa/games/2027006/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2027009@fslstats
@@ -173,7 +173,7 @@ DTSTART:20270124T060000Z
 DTEND:20270124T073000Z
 SUMMARY:19U AAA: HTI Stars at Granby L'Indigo
 LOCATION:
-DESCRIPTION:FSL 19U AAA game #50014. Stats: https://replay88.github.io/19u-aaa/games/2027009/
+DESCRIPTION:FSL 19U AAA game #50014. Stats: https://fslstats.com/19u-aaa/games/2027009/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2027011@fslstats
@@ -182,6 +182,6 @@ DTSTART:20270211T190000Z
 DTEND:20270211T203000Z
 SUMMARY:19U AAA: Victus Academy at HTI Stars
 LOCATION:
-DESCRIPTION:FSL 19U AAA game #50015. Stats: https://replay88.github.io/19u-aaa/games/2027011/
+DESCRIPTION:FSL 19U AAA game #50015. Stats: https://fslstats.com/19u-aaa/games/2027011/
 END:VEVENT
 END:VCALENDAR

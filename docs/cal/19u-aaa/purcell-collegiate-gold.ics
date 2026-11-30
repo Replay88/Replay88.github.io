@@ -11,7 +11,7 @@ DTSTART:20260925T220000Z
 DTEND:20260925T233000Z
 SUMMARY:19U AAA: Purcell Collegiate- Gold 10 – Aurora Hockey Club 0 (Final)
 LOCATION:Morinville Silent Ice Gardens
-DESCRIPTION:FSL 19U AAA game #687. Stats: https://replay88.github.io/19u-aaa/games/2008446/
+DESCRIPTION:FSL 19U AAA game #687. Stats: https://fslstats.com/19u-aaa/games/2008446/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2008456@fslstats
@@ -20,7 +20,7 @@ DTSTART:20260926T173000Z
 DTEND:20260926T190000Z
 SUMMARY:19U AAA: Jr. Ooks 4 – Purcell Collegiate- Gold 5 (Final)
 LOCATION:Morinville Silent Ice Gardens
-DESCRIPTION:FSL 19U AAA game #737. Stats: https://replay88.github.io/19u-aaa/games/2008456/
+DESCRIPTION:FSL 19U AAA game #737. Stats: https://fslstats.com/19u-aaa/games/2008456/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018008@fslstats
@@ -29,7 +29,7 @@ DTSTART:20261003T021500Z
 DTEND:20261003T034500Z
 SUMMARY:19U AAA: Purcell Collegiate- Green 1 – Purcell Collegiate- Gold 5 (Final)
 LOCATION:The Rinks at Summit Centre West Rink
-DESCRIPTION:FSL 19U AAA game #762. Stats: https://replay88.github.io/19u-aaa/games/2018008/
+DESCRIPTION:FSL 19U AAA game #762. Stats: https://fslstats.com/19u-aaa/games/2018008/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018014@fslstats
@@ -38,7 +38,7 @@ DTSTART:20261003T193000Z
 DTEND:20261003T210000Z
 SUMMARY:19U AAA: Jr. Ooks 0 – Purcell Collegiate- Gold 5 (Final)
 LOCATION:The Rinks at Summit Centre East Rink
-DESCRIPTION:FSL 19U AAA game #739. Stats: https://replay88.github.io/19u-aaa/games/2018014/
+DESCRIPTION:FSL 19U AAA game #739. Stats: https://fslstats.com/19u-aaa/games/2018014/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018027@fslstats
@@ -47,7 +47,7 @@ DTSTART:20261004T194500Z
 DTEND:20261004T211500Z
 SUMMARY:19U AAA: Purcell Collegiate- Gold 4 – Langley Leafs 3 (Final)
 LOCATION:The Rinks at Summit Centre East Rink
-DESCRIPTION:FSL 19U AAA game #750. Stats: https://replay88.github.io/19u-aaa/games/2018027/
+DESCRIPTION:FSL 19U AAA game #750. Stats: https://fslstats.com/19u-aaa/games/2018027/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018115@fslstats
@@ -56,7 +56,7 @@ DTSTART:20261024T153000Z
 DTEND:20261024T170000Z
 SUMMARY:19U AAA: Calgary Glaciers 0 – Purcell Collegiate- Gold 15 (Final)
 LOCATION:Kimberley Civic Centre
-DESCRIPTION:FSL 19U AAA game #709. Stats: https://replay88.github.io/19u-aaa/games/2018115/
+DESCRIPTION:FSL 19U AAA game #709. Stats: https://fslstats.com/19u-aaa/games/2018115/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018130@fslstats
@@ -65,7 +65,7 @@ DTSTART:20261025T163000Z
 DTEND:20261025T180000Z
 SUMMARY:19U AAA: Purcell Collegiate- Gold 3 – Bow Valley Nationals 0 (Final)
 LOCATION:Kimberley Civic Centre
-DESCRIPTION:FSL 19U AAA game #710. Stats: https://replay88.github.io/19u-aaa/games/2018130/
+DESCRIPTION:FSL 19U AAA game #710. Stats: https://fslstats.com/19u-aaa/games/2018130/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018737@fslstats
@@ -74,7 +74,7 @@ DTSTART:20261114T170000Z
 DTEND:20261114T183000Z
 SUMMARY:19U AAA: Sask Phantoms 0 – Purcell Collegiate- Gold 14 (Final)
 LOCATION:7 Chiefs Sportsplex & Jim Starlight Centre (2)
-DESCRIPTION:FSL 19U AAA game #764. Stats: https://replay88.github.io/19u-aaa/games/2018737/
+DESCRIPTION:FSL 19U AAA game #764. Stats: https://fslstats.com/19u-aaa/games/2018737/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018725@fslstats
@@ -83,7 +83,7 @@ DTSTART:20261115T001500Z
 DTEND:20261115T014500Z
 SUMMARY:19U AAA: Purcell Collegiate- Gold 14 – Aurora Hockey Club 2 (Final)
 LOCATION:7 Chiefs Sportsplex & Jim Starlight Centre (2)
-DESCRIPTION:FSL 19U AAA game #689. Stats: https://replay88.github.io/19u-aaa/games/2018725/
+DESCRIPTION:FSL 19U AAA game #689. Stats: https://fslstats.com/19u-aaa/games/2018725/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018761@fslstats
@@ -92,7 +92,7 @@ DTSTART:20261115T161500Z
 DTEND:20261115T174500Z
 SUMMARY:19U AAA: Purcell Collegiate- Gold 5 – Sask Phantoms 3 (Final)
 LOCATION:7 Chiefs Sportsplex & Jim Starlight Centre (1)
-DESCRIPTION:FSL 19U AAA game #765. Stats: https://replay88.github.io/19u-aaa/games/2018761/
+DESCRIPTION:FSL 19U AAA game #765. Stats: https://fslstats.com/19u-aaa/games/2018761/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018777@fslstats
@@ -101,7 +101,7 @@ DTSTART:20261128T003000Z
 DTEND:20261128T020000Z
 SUMMARY:19U AAA: Purcell Collegiate- Gold 4 – Purcell Collegiate- Green 0 (Final)
 LOCATION:Kimberley Civic Centre
-DESCRIPTION:FSL 19U AAA game #758. Stats: https://replay88.github.io/19u-aaa/games/2018777/
+DESCRIPTION:FSL 19U AAA game #758. Stats: https://fslstats.com/19u-aaa/games/2018777/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018781@fslstats
@@ -110,7 +110,7 @@ DTSTART:20261128T143000Z
 DTEND:20261128T160000Z
 SUMMARY:19U AAA: Purcell Collegiate- Green 2 – Purcell Collegiate- Gold 1 (Final)
 LOCATION:Kimberley Civic Centre
-DESCRIPTION:FSL 19U AAA game #759. Stats: https://replay88.github.io/19u-aaa/games/2018781/
+DESCRIPTION:FSL 19U AAA game #759. Stats: https://fslstats.com/19u-aaa/games/2018781/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018803@fslstats
@@ -119,7 +119,7 @@ DTSTART:20261205T010000Z
 DTEND:20261205T023000Z
 SUMMARY:19U AAA: Langley Leafs at Purcell Collegiate- Gold
 LOCATION:Boundary Expo Recreation Centre
-DESCRIPTION:FSL 19U AAA game #748. Stats: https://replay88.github.io/19u-aaa/games/2018803/
+DESCRIPTION:FSL 19U AAA game #748. Stats: https://fslstats.com/19u-aaa/games/2018803/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018819@fslstats
@@ -128,7 +128,7 @@ DTSTART:20261205T231500Z
 DTEND:20261206T004500Z
 SUMMARY:19U AAA: Purcell Collegiate- Gold at Langley Leafs
 LOCATION:Boundary Expo Recreation Centre
-DESCRIPTION:FSL 19U AAA game #749. Stats: https://replay88.github.io/19u-aaa/games/2018819/
+DESCRIPTION:FSL 19U AAA game #749. Stats: https://fslstats.com/19u-aaa/games/2018819/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104769@fslstats
@@ -137,7 +137,7 @@ DTSTART:20270116T184500Z
 DTEND:20270116T201500Z
 SUMMARY:19U AAA: Aurora Hockey Club at Purcell Collegiate- Gold
 LOCATION:Morinville Silent Ice Gardens
-DESCRIPTION:FSL 19U AAA game #688. Stats: https://replay88.github.io/19u-aaa/games/2104769/
+DESCRIPTION:FSL 19U AAA game #688. Stats: https://fslstats.com/19u-aaa/games/2104769/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104784@fslstats
@@ -146,7 +146,7 @@ DTSTART:20270117T190000Z
 DTEND:20270117T203000Z
 SUMMARY:19U AAA: Purcell Collegiate- Gold at Jr. Ooks
 LOCATION:Morinville Silent Ice Gardens
-DESCRIPTION:FSL 19U AAA game #738. Stats: https://replay88.github.io/19u-aaa/games/2104784/
+DESCRIPTION:FSL 19U AAA game #738. Stats: https://fslstats.com/19u-aaa/games/2104784/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104788@fslstats
@@ -155,7 +155,7 @@ DTSTART:20270122T143000Z
 DTEND:20270122T160000Z
 SUMMARY:19U AAA: Calgary Glaciers at Purcell Collegiate- Gold
 LOCATION:Kimberley Civic Centre
-DESCRIPTION:FSL 19U AAA game #726. Stats: https://replay88.github.io/19u-aaa/games/2104788/
+DESCRIPTION:FSL 19U AAA game #726. Stats: https://fslstats.com/19u-aaa/games/2104788/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104813@fslstats
@@ -164,7 +164,7 @@ DTSTART:20270123T193000Z
 DTEND:20270123T210000Z
 SUMMARY:19U AAA: Purcell Collegiate- Gold at Calgary Glaciers
 LOCATION:Kimberley Civic Centre
-DESCRIPTION:FSL 19U AAA game #725. Stats: https://replay88.github.io/19u-aaa/games/2104813/
+DESCRIPTION:FSL 19U AAA game #725. Stats: https://fslstats.com/19u-aaa/games/2104813/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104826@fslstats
@@ -173,7 +173,7 @@ DTSTART:20270124T143000Z
 DTEND:20270124T160000Z
 SUMMARY:19U AAA: Purcell Collegiate- Gold at Bow Valley Nationals
 LOCATION:Kimberley Civic Centre
-DESCRIPTION:FSL 19U AAA game #711. Stats: https://replay88.github.io/19u-aaa/games/2104826/
+DESCRIPTION:FSL 19U AAA game #711. Stats: https://fslstats.com/19u-aaa/games/2104826/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104892@fslstats
@@ -182,7 +182,7 @@ DTSTART:20270206T213000Z
 DTEND:20270206T230000Z
 SUMMARY:19U AAA: Purcell Collegiate- Gold at Purcell Collegiate- Green
 LOCATION:Kimberley Civic Centre
-DESCRIPTION:FSL 19U AAA game #760. Stats: https://replay88.github.io/19u-aaa/games/2104892/
+DESCRIPTION:FSL 19U AAA game #760. Stats: https://fslstats.com/19u-aaa/games/2104892/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104899@fslstats
@@ -191,7 +191,7 @@ DTSTART:20270207T143000Z
 DTEND:20270207T160000Z
 SUMMARY:19U AAA: Purcell Collegiate- Green at Purcell Collegiate- Gold
 LOCATION:Kimberley Civic Centre
-DESCRIPTION:FSL 19U AAA game #761. Stats: https://replay88.github.io/19u-aaa/games/2104899/
+DESCRIPTION:FSL 19U AAA game #761. Stats: https://fslstats.com/19u-aaa/games/2104899/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104910@fslstats
@@ -200,7 +200,7 @@ DTSTART:20270212T191500Z
 DTEND:20270212T204500Z
 SUMMARY:19U AAA: Langley Leafs at Purcell Collegiate- Gold
 LOCATION:Planet Ice - Total Sport Entertainment (Ice 3)
-DESCRIPTION:FSL 19U AAA game #724. Stats: https://replay88.github.io/19u-aaa/games/2104910/
+DESCRIPTION:FSL 19U AAA game #724. Stats: https://fslstats.com/19u-aaa/games/2104910/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104937@fslstats
@@ -209,7 +209,7 @@ DTSTART:20270213T200000Z
 DTEND:20270213T213000Z
 SUMMARY:19U AAA: Aurora Hockey Club at Purcell Collegiate- Gold
 LOCATION:Planet Ice - Total Sport Entertainment (Ice 3)
-DESCRIPTION:FSL 19U AAA game #766. Stats: https://replay88.github.io/19u-aaa/games/2104937/
+DESCRIPTION:FSL 19U AAA game #766. Stats: https://fslstats.com/19u-aaa/games/2104937/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104956@fslstats
@@ -218,6 +218,6 @@ DTSTART:20270214T164500Z
 DTEND:20270214T181500Z
 SUMMARY:19U AAA: Purcell Collegiate- Gold at Calgary Glaciers
 LOCATION:Planet Ice - Total Sport Entertainment (Ice 4)
-DESCRIPTION:FSL 19U AAA game #723. Stats: https://replay88.github.io/19u-aaa/games/2104956/
+DESCRIPTION:FSL 19U AAA game #723. Stats: https://fslstats.com/19u-aaa/games/2104956/
 END:VEVENT
 END:VCALENDAR

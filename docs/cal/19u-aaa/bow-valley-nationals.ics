@@ -11,7 +11,7 @@ DTSTART:20260918T210000Z
 DTEND:20260918T223000Z
 SUMMARY:19U AAA: Langley Leafs 6 – Bow Valley Nationals 1 (Final)
 LOCATION:The Rinks at Summit Centre East Rink
-DESCRIPTION:FSL 19U AAA game #708. Stats: https://replay88.github.io/19u-aaa/games/2008402/
+DESCRIPTION:FSL 19U AAA game #708. Stats: https://fslstats.com/19u-aaa/games/2008402/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2008417@fslstats
@@ -20,7 +20,7 @@ DTSTART:20260919T163000Z
 DTEND:20260919T180000Z
 SUMMARY:19U AAA: Langley Leafs 5 – Bow Valley Nationals 4 (Final)
 LOCATION:The Rinks at Summit Centre West Rink
-DESCRIPTION:FSL 19U AAA game #706. Stats: https://replay88.github.io/19u-aaa/games/2008417/
+DESCRIPTION:FSL 19U AAA game #706. Stats: https://fslstats.com/19u-aaa/games/2008417/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2008431@fslstats
@@ -29,7 +29,7 @@ DTSTART:20260920T140000Z
 DTEND:20260920T153000Z
 SUMMARY:19U AAA: Bow Valley Nationals 2 – Langley Leafs 4 (Final)
 LOCATION:The Rinks at Summit Centre West Rink
-DESCRIPTION:FSL 19U AAA game #707. Stats: https://replay88.github.io/19u-aaa/games/2008431/
+DESCRIPTION:FSL 19U AAA game #707. Stats: https://fslstats.com/19u-aaa/games/2008431/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2008445@fslstats
@@ -38,7 +38,7 @@ DTSTART:20260925T213000Z
 DTEND:20260925T230000Z
 SUMMARY:19U AAA: Bow Valley Nationals 9 – Sask Phantoms 0 (Final)
 LOCATION:SLS Centre - Totem 1
-DESCRIPTION:FSL 19U AAA game #717. Stats: https://replay88.github.io/19u-aaa/games/2008445/
+DESCRIPTION:FSL 19U AAA game #717. Stats: https://fslstats.com/19u-aaa/games/2008445/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2008458@fslstats
@@ -47,7 +47,7 @@ DTSTART:20260926T190000Z
 DTEND:20260926T203000Z
 SUMMARY:19U AAA: Sask Phantoms 1 – Bow Valley Nationals 4 (Final)
 LOCATION:SLS Centre - Totem 2
-DESCRIPTION:FSL 19U AAA game #715. Stats: https://replay88.github.io/19u-aaa/games/2008458/
+DESCRIPTION:FSL 19U AAA game #715. Stats: https://fslstats.com/19u-aaa/games/2008458/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2008469@fslstats
@@ -56,7 +56,7 @@ DTSTART:20260927T151500Z
 DTEND:20260927T164500Z
 SUMMARY:19U AAA: Bow Valley Nationals 7 – Sask Phantoms 0 (Final)
 LOCATION:SLS Centre - Totem 2
-DESCRIPTION:FSL 19U AAA game #716. Stats: https://replay88.github.io/19u-aaa/games/2008469/
+DESCRIPTION:FSL 19U AAA game #716. Stats: https://fslstats.com/19u-aaa/games/2008469/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018052@fslstats
@@ -65,7 +65,7 @@ DTSTART:20261010T200000Z
 DTEND:20261010T213000Z
 SUMMARY:19U AAA: Bow Valley Nationals 3 – Langley Leafs 0 (Final)
 LOCATION:Canmore Recreation Centre Thelma Crowe
-DESCRIPTION:FSL 19U AAA game #705. Stats: https://replay88.github.io/19u-aaa/games/2018052/
+DESCRIPTION:FSL 19U AAA game #705. Stats: https://fslstats.com/19u-aaa/games/2018052/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2084309@fslstats
@@ -74,7 +74,7 @@ DTSTART:20261017T010000Z
 DTEND:20261017T023000Z
 SUMMARY:19U AAA: Bow Valley Nationals 0 – L'Indigo Granby 4 (Final)
 LOCATION:Gemini Sportsplex (Green)
-DESCRIPTION:FSL 19U AAA game #1001. Stats: https://replay88.github.io/19u-aaa/games/2084309/
+DESCRIPTION:FSL 19U AAA game #1001. Stats: https://fslstats.com/19u-aaa/games/2084309/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2084312@fslstats
@@ -83,7 +83,7 @@ DTSTART:20261017T143000Z
 DTEND:20261017T160000Z
 SUMMARY:19U AAA: HTI Stars 3 – Bow Valley Nationals 1 (Final)
 LOCATION:Gemini Sportsplex (Green)
-DESCRIPTION:FSL 19U AAA game #1003. Stats: https://replay88.github.io/19u-aaa/games/2084312/
+DESCRIPTION:FSL 19U AAA game #1003. Stats: https://fslstats.com/19u-aaa/games/2084312/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2084317@fslstats
@@ -92,7 +92,7 @@ DTSTART:20261017T223000Z
 DTEND:20261018T000000Z
 SUMMARY:19U AAA: Bow Valley Nationals 1 – Ste Cecile Stallions 2 (Final)
 LOCATION:Gemini Sportsplex (Green)
-DESCRIPTION:FSL 19U AAA game #1006. Stats: https://replay88.github.io/19u-aaa/games/2084317/
+DESCRIPTION:FSL 19U AAA game #1006. Stats: https://fslstats.com/19u-aaa/games/2084317/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2084319@fslstats
@@ -101,7 +101,7 @@ DTSTART:20261018T140000Z
 DTEND:20261018T153000Z
 SUMMARY:19U AAA: LSL Huskies 0 – Bow Valley Nationals 7 (Final)
 LOCATION:Gemini Sportsplex (Blue)
-DESCRIPTION:FSL 19U AAA game #1008. Stats: https://replay88.github.io/19u-aaa/games/2084319/
+DESCRIPTION:FSL 19U AAA game #1008. Stats: https://fslstats.com/19u-aaa/games/2084319/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018109@fslstats
@@ -110,7 +110,7 @@ DTSTART:20261023T230000Z
 DTEND:20261024T003000Z
 SUMMARY:19U AAA: Bow Valley Nationals 0 – Purcell Collegiate- Green 5 (Final)
 LOCATION:Headwaters Academy Arena
-DESCRIPTION:FSL 19U AAA game #712. Stats: https://replay88.github.io/19u-aaa/games/2018109/
+DESCRIPTION:FSL 19U AAA game #712. Stats: https://fslstats.com/19u-aaa/games/2018109/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018117@fslstats
@@ -119,7 +119,7 @@ DTSTART:20261024T180000Z
 DTEND:20261024T193000Z
 SUMMARY:19U AAA: Bow Valley Nationals 1 – Purcell Collegiate- Green 2 (Final)
 LOCATION:Kimberley Civic Centre
-DESCRIPTION:FSL 19U AAA game #727. Stats: https://replay88.github.io/19u-aaa/games/2018117/
+DESCRIPTION:FSL 19U AAA game #727. Stats: https://fslstats.com/19u-aaa/games/2018117/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018130@fslstats
@@ -128,7 +128,7 @@ DTSTART:20261025T163000Z
 DTEND:20261025T180000Z
 SUMMARY:19U AAA: Purcell Collegiate- Gold 3 – Bow Valley Nationals 0 (Final)
 LOCATION:Kimberley Civic Centre
-DESCRIPTION:FSL 19U AAA game #710. Stats: https://replay88.github.io/19u-aaa/games/2018130/
+DESCRIPTION:FSL 19U AAA game #710. Stats: https://fslstats.com/19u-aaa/games/2018130/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018690@fslstats
@@ -137,7 +137,7 @@ DTSTART:20261107T211500Z
 DTEND:20261107T224500Z
 SUMMARY:19U AAA: Bow Valley Nationals 8 – Calgary Glaciers 3 (Final)
 LOCATION:Banff Recreation Centre - Arena 1
-DESCRIPTION:FSL 19U AAA game #697. Stats: https://replay88.github.io/19u-aaa/games/2018690/
+DESCRIPTION:FSL 19U AAA game #697. Stats: https://fslstats.com/19u-aaa/games/2018690/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018706@fslstats
@@ -146,7 +146,7 @@ DTSTART:20261108T190000Z
 DTEND:20261108T203000Z
 SUMMARY:19U AAA: Calgary Glaciers 2 – Bow Valley Nationals 12 (Final)
 LOCATION:Banff Recreation Centre - Arena 1
-DESCRIPTION:FSL 19U AAA game #699. Stats: https://replay88.github.io/19u-aaa/games/2018706/
+DESCRIPTION:FSL 19U AAA game #699. Stats: https://fslstats.com/19u-aaa/games/2018706/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018717@fslstats
@@ -155,7 +155,7 @@ DTSTART:20261113T154500Z
 DTEND:20261113T171500Z
 SUMMARY:19U AAA: Calgary Glaciers 0 – Bow Valley Nationals 9 (Final)
 LOCATION:7 Chiefs Sportsplex & Jim Starlight Centre (2)
-DESCRIPTION:FSL 19U AAA game #701. Stats: https://replay88.github.io/19u-aaa/games/2018717/
+DESCRIPTION:FSL 19U AAA game #701. Stats: https://fslstats.com/19u-aaa/games/2018717/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018780@fslstats
@@ -164,7 +164,7 @@ DTSTART:20261128T141500Z
 DTEND:20261128T154500Z
 SUMMARY:19U AAA: Jr. Ooks 1 – Bow Valley Nationals 4 (Final)
 LOCATION:Silent Ice Center - Hesco Arena
-DESCRIPTION:FSL 19U AAA game #704. Stats: https://replay88.github.io/19u-aaa/games/2018780/
+DESCRIPTION:FSL 19U AAA game #704. Stats: https://fslstats.com/19u-aaa/games/2018780/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018775@fslstats
@@ -173,7 +173,7 @@ DTSTART:20261129T160000Z
 DTEND:20261129T173000Z
 SUMMARY:19U AAA: Bow Valley Nationals 1 – Jr. Ooks 4 (Final)
 LOCATION:Morinville Silent Ice Gardens
-DESCRIPTION:FSL 19U AAA game #702. Stats: https://replay88.github.io/19u-aaa/games/2018775/
+DESCRIPTION:FSL 19U AAA game #702. Stats: https://fslstats.com/19u-aaa/games/2018775/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104721@fslstats
@@ -182,7 +182,7 @@ DTSTART:20270108T211500Z
 DTEND:20270108T224500Z
 SUMMARY:19U AAA: Bow Valley Nationals at Calgary Glaciers
 LOCATION:Great Plains Arena 1
-DESCRIPTION:FSL 19U AAA game #698. Stats: https://replay88.github.io/19u-aaa/games/2104721/
+DESCRIPTION:FSL 19U AAA game #698. Stats: https://fslstats.com/19u-aaa/games/2104721/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2105013@fslstats
@@ -191,7 +191,7 @@ DTSTART:20270115T211500Z
 DTEND:20270115T224500Z
 SUMMARY:19U AAA: Calgary Glaciers at Bow Valley Nationals
 LOCATION:SLS Centre - Totem 1
-DESCRIPTION:FSL 19U AAA game #700. Stats: https://replay88.github.io/19u-aaa/games/2105013/
+DESCRIPTION:FSL 19U AAA game #700. Stats: https://fslstats.com/19u-aaa/games/2105013/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104799@fslstats
@@ -200,7 +200,7 @@ DTSTART:20270123T010000Z
 DTEND:20270123T023000Z
 SUMMARY:19U AAA: Bow Valley Nationals at Purcell Collegiate- Green
 LOCATION:Kimberley Civic Centre
-DESCRIPTION:FSL 19U AAA game #714. Stats: https://replay88.github.io/19u-aaa/games/2104799/
+DESCRIPTION:FSL 19U AAA game #714. Stats: https://fslstats.com/19u-aaa/games/2104799/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104810@fslstats
@@ -209,7 +209,7 @@ DTSTART:20270123T170000Z
 DTEND:20270123T183000Z
 SUMMARY:19U AAA: Purcell Collegiate- Green at Bow Valley Nationals
 LOCATION:Kimberley Civic Centre
-DESCRIPTION:FSL 19U AAA game #713. Stats: https://replay88.github.io/19u-aaa/games/2104810/
+DESCRIPTION:FSL 19U AAA game #713. Stats: https://fslstats.com/19u-aaa/games/2104810/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104826@fslstats
@@ -218,7 +218,7 @@ DTSTART:20270124T143000Z
 DTEND:20270124T160000Z
 SUMMARY:19U AAA: Purcell Collegiate- Gold at Bow Valley Nationals
 LOCATION:Kimberley Civic Centre
-DESCRIPTION:FSL 19U AAA game #711. Stats: https://replay88.github.io/19u-aaa/games/2104826/
+DESCRIPTION:FSL 19U AAA game #711. Stats: https://fslstats.com/19u-aaa/games/2104826/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104888@fslstats
@@ -227,7 +227,7 @@ DTSTART:20270206T024500Z
 DTEND:20270206T041500Z
 SUMMARY:19U AAA: Aurora Hockey Club at Bow Valley Nationals
 LOCATION:Morinville Silent Ice Gardens
-DESCRIPTION:FSL 19U AAA game #675. Stats: https://replay88.github.io/19u-aaa/games/2104888/
+DESCRIPTION:FSL 19U AAA game #675. Stats: https://fslstats.com/19u-aaa/games/2104888/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104897@fslstats
@@ -236,7 +236,7 @@ DTSTART:20270207T010000Z
 DTEND:20270207T023000Z
 SUMMARY:19U AAA: Bow Valley Nationals at Jr. Ooks
 LOCATION:Morinville Silent Ice Gardens
-DESCRIPTION:FSL 19U AAA game #703. Stats: https://replay88.github.io/19u-aaa/games/2104897/
+DESCRIPTION:FSL 19U AAA game #703. Stats: https://fslstats.com/19u-aaa/games/2104897/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104962@fslstats
@@ -245,7 +245,7 @@ DTSTART:20270219T171500Z
 DTEND:20270219T184500Z
 SUMMARY:19U AAA: Bow Valley Nationals at Aurora Hockey Club
 LOCATION:Silent Ice Center - Hatch Co. Arena
-DESCRIPTION:FSL 19U AAA game #674. Stats: https://replay88.github.io/19u-aaa/games/2104962/
+DESCRIPTION:FSL 19U AAA game #674. Stats: https://fslstats.com/19u-aaa/games/2104962/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104976@fslstats
@@ -254,6 +254,6 @@ DTSTART:20270220T173000Z
 DTEND:20270220T190000Z
 SUMMARY:19U AAA: Aurora Hockey Club at Bow Valley Nationals
 LOCATION:Silent Ice Center - Hatch Co. Arena
-DESCRIPTION:FSL 19U AAA game #673. Stats: https://replay88.github.io/19u-aaa/games/2104976/
+DESCRIPTION:FSL 19U AAA game #673. Stats: https://fslstats.com/19u-aaa/games/2104976/
 END:VEVENT
 END:VCALENDAR
