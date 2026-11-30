@@ -1,0 +1,52 @@
+name: Update FSL stats
+
+on:
+  schedule:
+    # GitHub often runs cron late or skips top-of-the-hour slots, so run often and off the hour.
+    # Game days (Fri-Sun, Mountain): every 30 min from 8:17am to 11:47pm
+    - cron: "17,47 14-23 * * 5,6,0"
+    - cron: "17,47 0-5 * * 6,0,1"
+    # Weekdays: every 2 hours from 7:17am
+    - cron: "17 13-23/2 * * 1-4"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      TZ: America/Edmonton
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet pillow
+      - name: Pull new games and rebuild the site
+        run: python3 -I tools/update.py
+      - name: Weekend digest (only if secrets are set)
+        env:
+          DIGEST_DIVISIONS: ${{ secrets.DIGEST_DIVISIONS }}
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          DIGEST_TO: ${{ secrets.DIGEST_TO }}
+          DIGEST_FROM: ${{ secrets.DIGEST_FROM }}
+        run: python3 -I tools/digest.py
+      - name: Commit if anything changed
+        run: |
+          git config user.name "fsl-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cache/state.json cache/digest.json docs 2>/dev/null || git add cache/state.json docs
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Update stats $(date '+%b %-d %-I:%M %p')"
+          git push

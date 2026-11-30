@@ -1,0 +1,223 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FSL Statistics//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Purcell Collegiate- Green (19U AAA)
+X-WR-TIMEZONE:America/Edmonton
+BEGIN:VEVENT
+UID:fsl-2008449@fslstats
+DTSTAMP:20260926T003000Z
+DTSTART:20260926T003000Z
+DTEND:20260926T020000Z
+SUMMARY:19U AAA: Purcell Collegiate- Green 1 – Jr. Ooks 2 (Final)
+LOCATION:Morinville Silent Ice Gardens
+DESCRIPTION:FSL 19U AAA game #741. Stats: https://replay88.github.io/19u-aaa/games/2008449/
+END:VEVENT
+BEGIN:VEVENT
+UID:fsl-2008454@fslstats
+DTSTAMP:20260926T150000Z
+DTSTART:20260926T150000Z
+DTEND:20260926T163000Z
+SUMMARY:19U AAA: Purcell Collegiate- Green 6 – Aurora Hockey Club 2 (Final)
+LOCATION:Morinville Silent Ice Gardens
+DESCRIPTION:FSL 19U AAA game #692. Stats: https://replay88.github.io/19u-aaa/games/2008454/
+END:VEVENT
+BEGIN:VEVENT
+UID:fsl-2008464@fslstats
+DTSTAMP:20260927T000000Z
+DTSTART:20260927T000000Z
+DTEND:20260927T013000Z
+SUMMARY:19U AAA: Jr. Ooks 0 – Purcell Collegiate- Green 2 (Final)
+LOCATION:Morinville Silent Ice Gardens
+DESCRIPTION:FSL 19U AAA game #743. Stats: https://replay88.github.io/19u-aaa/games/2008464/
+END:VEVENT
+BEGIN:VEVENT
+UID:fsl-2008467@fslstats
+DTSTAMP:20260927T140000Z
+DTSTART:20260927T140000Z
+DTEND:20260927T153000Z
+SUMMARY:19U AAA: Aurora Hockey Club 0 – Purcell Collegiate- Green 7 (Final)
+LOCATION:Morinville Silent Ice Gardens
+DESCRIPTION:FSL 19U AAA game #690. Stats: https://replay88.github.io/19u-aaa/games/2008467/
+END:VEVENT
+BEGIN:VEVENT
+UID:fsl-2018008@fslstats
+DTSTAMP:20261003T021500Z
+DTSTART:20261003T021500Z
+DTEND:20261003T034500Z
+SUMMARY:19U AAA: Purcell Collegiate- Green 1 – Purcell Collegiate- Gold 5 (Final)
+LOCATION:The Rinks at Summit Centre West Rink
+DESCRIPTION:FSL 19U AAA game #762. Stats: https://replay88.github.io/19u-aaa/games/2018008/
+END:VEVENT
+BEGIN:VEVENT
+UID:fsl-2018019@fslstats
+DTSTAMP:20261003T191500Z
+DTSTART:20261003T191500Z
+DTEND:20261003T204500Z
+SUMMARY:19U AAA: Langley Leafs 3 – Purcell Collegiate- Green 6 (Final)
+LOCATION:The Rinks at Summit Centre West Rink
+DESCRIPTION:FSL 19U AAA game #752. Stats: https://replay88.github.io/19u-aaa/games/2018019/
+END:VEVENT
+BEGIN:VEVENT
+UID:fsl-2018028@fslstats
+DTSTAMP:20261004T191500Z
+DTSTART:20261004T191500Z
+DTEND:20261004T204500Z
+SUMMARY:19U AAA: Jr. Ooks 2 – Purcell Collegiate- Green 3 (Final)
+LOCATION:The Rinks at Summit Centre West Rink
+DESCRIPTION:FSL 19U AAA game #740. Stats: https://replay88.github.io/19u-aaa/games/2018028/
+END:VEVENT
+BEGIN:VEVENT
+UID:fsl-2018109@fslstats
+DTSTAMP:20261023T230000Z
+DTSTART:20261023T230000Z
+DTEND:20261024T003000Z
+SUMMARY:19U AAA: Bow Valley Nationals 0 – Purcell Collegiate- Green 5 (Final)
+LOCATION:Headwaters Academy Arena
+DESCRIPTION:FSL 19U AAA game #712. Stats: https://replay88.github.io/19u-aaa/games/2018109/
+END:VEVENT
+BEGIN:VEVENT
+UID:fsl-2018117@fslstats
+DTSTAMP:20261024T180000Z
+DTSTART:20261024T180000Z
+DTEND:20261024T193000Z
+SUMMARY:19U AAA: Bow Valley Nationals 1 – Purcell Collegiate- Green 2 (Final)
+LOCATION:Kimberley Civic Centre
+DESCRIPTION:FSL 19U AAA game #727. Stats: https://replay88.github.io/19u-aaa/games/2018117/
+END:VEVENT
+BEGIN:VEVENT
+UID:fsl-2018133@fslstats
+DTSTAMP:20261025T190000Z
+DTSTART:20261025T190000Z
+DTEND:20261025T203000Z
+SUMMARY:19U AAA: Purcell Collegiate- Green 11 – Calgary Glaciers 0 (Final)
+LOCATION:Kimberley Civic Centre
+DESCRIPTION:FSL 19U AAA game #730. Stats: https://replay88.github.io/19u-aaa/games/2018133/
+END:VEVENT
+BEGIN:VEVENT
+UID:fsl-2018777@fslstats
+DTSTAMP:20261128T003000Z
+DTSTART:20261128T003000Z
+DTEND:20261128T020000Z
+SUMMARY:19U AAA: Purcell Collegiate- Gold 4 – Purcell Collegiate- Green 0 (Final)
+LOCATION:Kimberley Civic Centre
+DESCRIPTION:FSL 19U AAA game #758. Stats: https://replay88.github.io/19u-aaa/games/2018777/
+END:VEVENT
+BEGIN:VEVENT
+UID:fsl-2018781@fslstats
+DTSTAMP:20261128T143000Z
+DTSTART:20261128T143000Z
+DTEND:20261128T160000Z
+SUMMARY:19U AAA: Purcell Collegiate- Green 2 – Purcell Collegiate- Gold 1 (Final)
+LOCATION:Kimberley Civic Centre
+DESCRIPTION:FSL 19U AAA game #759. Stats: https://replay88.github.io/19u-aaa/games/2018781/
+END:VEVENT
+BEGIN:VEVENT
+UID:fsl-2018812@fslstats
+DTSTAMP:20261205T160000Z
+DTSTART:20261205T160000Z
+DTEND:20261205T173000Z
+SUMMARY:19U AAA: Purcell Collegiate- Green at Langley Leafs
+LOCATION:Boundary Expo Recreation Centre
+DESCRIPTION:FSL 19U AAA game #751. Stats: https://replay88.github.io/19u-aaa/games/2018812/
+END:VEVENT
+BEGIN:VEVENT
+UID:fsl-2018830@fslstats
+DTSTAMP:20261206T173000Z
+DTSTART:20261206T173000Z
+DTEND:20261206T190000Z
+SUMMARY:19U AAA: Langley Leafs at Purcell Collegiate- Green
+LOCATION:Boundary Expo Recreation Centre
+DESCRIPTION:FSL 19U AAA game #753. Stats: https://replay88.github.io/19u-aaa/games/2018830/
+END:VEVENT
+BEGIN:VEVENT
+UID:fsl-2104774@fslstats
+DTSTAMP:20270116T234500Z
+DTSTART:20270116T234500Z
+DTEND:20270117T011500Z
+SUMMARY:19U AAA: Purcell Collegiate- Green at Jr. Ooks
+LOCATION:Morinville Silent Ice Gardens
+DESCRIPTION:FSL 19U AAA game #742. Stats: https://replay88.github.io/19u-aaa/games/2104774/
+END:VEVENT
+BEGIN:VEVENT
+UID:fsl-2104778@fslstats
+DTSTAMP:20270117T140000Z
+DTSTART:20270117T140000Z
+DTEND:20270117T153000Z
+SUMMARY:19U AAA: Aurora Hockey Club at Purcell Collegiate- Green
+LOCATION:Morinville Silent Ice Gardens
+DESCRIPTION:FSL 19U AAA game #691. Stats: https://replay88.github.io/19u-aaa/games/2104778/
+END:VEVENT
+BEGIN:VEVENT
+UID:fsl-2104799@fslstats
+DTSTAMP:20270123T010000Z
+DTSTART:20270123T010000Z
+DTEND:20270123T023000Z
+SUMMARY:19U AAA: Bow Valley Nationals at Purcell Collegiate- Green
+LOCATION:Kimberley Civic Centre
+DESCRIPTION:FSL 19U AAA game #714. Stats: https://replay88.github.io/19u-aaa/games/2104799/
+END:VEVENT
+BEGIN:VEVENT
+UID:fsl-2104810@fslstats
+DTSTAMP:20270123T170000Z
+DTSTART:20270123T170000Z
+DTEND:20270123T183000Z
+SUMMARY:19U AAA: Purcell Collegiate- Green at Bow Valley Nationals
+LOCATION:Kimberley Civic Centre
+DESCRIPTION:FSL 19U AAA game #713. Stats: https://replay88.github.io/19u-aaa/games/2104810/
+END:VEVENT
+BEGIN:VEVENT
+UID:fsl-2104830@fslstats
+DTSTAMP:20270124T170000Z
+DTSTART:20270124T170000Z
+DTEND:20270124T183000Z
+SUMMARY:19U AAA: Purcell Collegiate- Green at Calgary Glaciers
+LOCATION:Kimberley Civic Centre
+DESCRIPTION:FSL 19U AAA game #729. Stats: https://replay88.github.io/19u-aaa/games/2104830/
+END:VEVENT
+BEGIN:VEVENT
+UID:fsl-2104892@fslstats
+DTSTAMP:20270206T213000Z
+DTSTART:20270206T213000Z
+DTEND:20270206T230000Z
+SUMMARY:19U AAA: Purcell Collegiate- Gold at Purcell Collegiate- Green
+LOCATION:Kimberley Civic Centre
+DESCRIPTION:FSL 19U AAA game #760. Stats: https://replay88.github.io/19u-aaa/games/2104892/
+END:VEVENT
+BEGIN:VEVENT
+UID:fsl-2104899@fslstats
+DTSTAMP:20270207T143000Z
+DTSTART:20270207T143000Z
+DTEND:20270207T160000Z
+SUMMARY:19U AAA: Purcell Collegiate- Green at Purcell Collegiate- Gold
+LOCATION:Kimberley Civic Centre
+DESCRIPTION:FSL 19U AAA game #761. Stats: https://replay88.github.io/19u-aaa/games/2104899/
+END:VEVENT
+BEGIN:VEVENT
+UID:fsl-2104907@fslstats
+DTSTAMP:20270212T164500Z
+DTSTART:20270212T164500Z
+DTEND:20270212T181500Z
+SUMMARY:19U AAA: Purcell Collegiate- Green at Aurora Hockey Club
+LOCATION:Planet Ice - Total Sport Entertainment (Ice 3)
+DESCRIPTION:FSL 19U AAA game #685. Stats: https://replay88.github.io/19u-aaa/games/2104907/
+END:VEVENT
+BEGIN:VEVENT
+UID:fsl-2104934@fslstats
+DTSTAMP:20270213T183000Z
+DTSTART:20270213T183000Z
+DTEND:20270213T200000Z
+SUMMARY:19U AAA: Purcell Collegiate- Green at Sask Phantoms
+LOCATION:Planet Ice - Total Sport Entertainment (Ice 4)
+DESCRIPTION:FSL 19U AAA game #767. Stats: https://replay88.github.io/19u-aaa/games/2104934/
+END:VEVENT
+BEGIN:VEVENT
+UID:fsl-2104952@fslstats
+DTSTAMP:20270214T160000Z
+DTSTART:20270214T160000Z
+DTEND:20270214T173000Z
+SUMMARY:19U AAA: Sask Phantoms at Purcell Collegiate- Green
+LOCATION:Planet Ice - Total Sport Entertainment (Ice 3)
+DESCRIPTION:FSL 19U AAA game #768. Stats: https://replay88.github.io/19u-aaa/games/2104952/
+END:VEVENT
+END:VCALENDAR
