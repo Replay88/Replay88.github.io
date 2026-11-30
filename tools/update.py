@@ -463,7 +463,8 @@ def main():
             bad_day[gid] = today
         if len(todo) >= 20 and len(errors) > 0.3 * len(todo):
             print(f"{label}: {len(errors)} of {len(todo)} pages failed (e.g. {errors[:3]}); the site is probably down")
-            failures += 1
+            if sid == CURRENT:  # old seasons just retry next run; only the live season fails the job
+                failures += 1
         S["games"] = {k: v for k, v in games.items() if k in sched and v}  # drop cancelled / stray games
         for gid, g in S["games"].items():
             g["div"] = sched[gid]["div"]  # the calendar's division name, always
