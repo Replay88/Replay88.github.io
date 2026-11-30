@@ -303,11 +303,22 @@ def schedule(sid):
 LOGO = re.compile(r'src="(https://cloud3\.rampinteractive\.com/[^"]*/team-logos/[^"]*?_([^"/]+?)\.(png|jpe?g|gif|webp))"', re.I)
 
 
+import html as _htmlmod
+_html_unescape = _htmlmod.unescape
+IMG = re.compile(r"<img\b[^>]*>", re.I)
+SRC = re.compile(r'src="(https://cloud3\.rampinteractive\.com/[^"]*/team-logos/[^"]+?\.(?:png|jpe?g|gif|webp))"', re.I)
+ALT = re.compile(r'alt="([^"]+)"', re.I)
+
+
 def find_logos(html, logos):
-    """Remember a logo URL for every team name seen in a page's image tags."""
-    for url, name, _ in LOGO.findall(html):
-        name = name.replace("&amp;", "&").replace("%20", " ").strip()
-        logos.setdefault(name, url)
+    """Remember a logo URL for every team. The FSL's logo files have names like "Glaciers Logo.png",
+    so the team comes from the image's alt text ("12U AAA- Calgary Glaciers"), not the file name."""
+    for tag in IMG.findall(html):
+        src, alt = SRC.search(tag), ALT.search(tag)
+        if src and alt:
+            name = _html_unescape(alt.group(1)).strip()
+            if name:
+                logos[name] = src.group(1)
 
 
 def knock_out_white(im):
@@ -392,6 +403,9 @@ def main():
                  "updated": state.get("updated")}
     state.setdefault("seasons", {})
     logos = state.setdefault("logos", {})
+    if state.get("logo_version") != 2:  # v2 = team from the image alt text; drop the old file-name keys
+        logos.clear()
+        state["logo_version"] = 2
     if not logos:  # first time: mine every cached page
         for f in os.listdir(PAGES):
             find_logos(open(os.path.join(PAGES, f), encoding="utf-8", errors="ignore").read(), logos)
