@@ -801,7 +801,7 @@ UID:fsl-2024461@fslstats
 DTSTAMP:20261205T013000Z
 DTSTART:20261205T013000Z
 DTEND:20261205T030000Z
-SUMMARY:16U AAA: Angels Pro Hockey 2 – Jr. Rustlers 1 (Final)
+SUMMARY:16U AAA: Angels Pro Hockey 1 – Jr. Rustlers 1 (Final)
 LOCATION:Lashburn Sportsplex
 DESCRIPTION:FSL 16U AAA game #514. Stats: https://fslstats.com/16u-aaa/games/2024461/
 END:VEVENT
@@ -1292,15 +1292,6 @@ LOCATION:Morinville Silent Ice Gardens
 DESCRIPTION:FSL 16U AAA game #535. Stats: https://fslstats.com/16u-aaa/games/2104885/
 END:VEVENT
 BEGIN:VEVENT
-UID:fsl-2104891@fslstats
-DTSTAMP:20270206T201500Z
-DTSTART:20270206T201500Z
-DTEND:20270206T214500Z
-SUMMARY:16U AAA: Angels Pro Hockey at Aurora Hockey Club
-LOCATION:Morinville Silent Ice Gardens
-DESCRIPTION:FSL 16U AAA game #499. Stats: https://fslstats.com/16u-aaa/games/2104891/
-END:VEVENT
-BEGIN:VEVENT
 UID:fsl-2104896@fslstats
 DTSTAMP:20270207T000000Z
 DTSTART:20270207T000000Z
@@ -1308,6 +1299,15 @@ DTEND:20270207T013000Z
 SUMMARY:16U AAA: Vancouver Aeros at Tri City Express
 LOCATION:Planet Ice - Delta - Canadian
 DESCRIPTION:FSL 16U AAA game #672. Stats: https://fslstats.com/16u-aaa/games/2104896/
+END:VEVENT
+BEGIN:VEVENT
+UID:fsl-2104891@fslstats
+DTSTAMP:20270207T010000Z
+DTSTART:20270207T010000Z
+DTEND:20270207T023000Z
+SUMMARY:16U AAA: Angels Pro Hockey at Aurora Hockey Club
+LOCATION:Morinville Silent Ice Gardens
+DESCRIPTION:FSL 16U AAA game #499. Stats: https://fslstats.com/16u-aaa/games/2104891/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104906@fslstats

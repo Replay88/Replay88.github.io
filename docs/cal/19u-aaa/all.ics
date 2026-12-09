@@ -995,6 +995,15 @@ LOCATION:Morinville Silent Ice Gardens
 DESCRIPTION:FSL 19U AAA game #675. Stats: https://fslstats.com/19u-aaa/games/2104888/
 END:VEVENT
 BEGIN:VEVENT
+UID:fsl-2104897@fslstats
+DTSTAMP:20270206T201500Z
+DTSTART:20270206T201500Z
+DTEND:20270206T214500Z
+SUMMARY:19U AAA: Bow Valley Nationals at Jr. Ooks
+LOCATION:Morinville Silent Ice Gardens
+DESCRIPTION:FSL 19U AAA game #703. Stats: https://fslstats.com/19u-aaa/games/2104897/
+END:VEVENT
+BEGIN:VEVENT
 UID:fsl-2104892@fslstats
 DTSTAMP:20270206T213000Z
 DTSTART:20270206T213000Z
@@ -1002,15 +1011,6 @@ DTEND:20270206T230000Z
 SUMMARY:19U AAA: Purcell Collegiate- Gold at Purcell Collegiate- Green
 LOCATION:Kimberley Civic Centre
 DESCRIPTION:FSL 19U AAA game #760. Stats: https://fslstats.com/19u-aaa/games/2104892/
-END:VEVENT
-BEGIN:VEVENT
-UID:fsl-2104897@fslstats
-DTSTAMP:20270207T010000Z
-DTSTART:20270207T010000Z
-DTEND:20270207T023000Z
-SUMMARY:19U AAA: Bow Valley Nationals at Jr. Ooks
-LOCATION:Morinville Silent Ice Gardens
-DESCRIPTION:FSL 19U AAA game #703. Stats: https://fslstats.com/19u-aaa/games/2104897/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104899@fslstats
