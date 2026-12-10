@@ -185,15 +185,6 @@ LOCATION:Canmore Recreation Centre Thelma Crowe
 DESCRIPTION:FSL 14U AA game #148. Stats: https://fslstats.com/14u-aa/games/2018021/
 END:VEVENT
 BEGIN:VEVENT
-UID:fsl-2018023@fslstats
-DTSTAMP:20261004T141500Z
-DTSTART:20261004T141500Z
-DTEND:20261004T154500Z
-SUMMARY:14U AA: Manitoba Mavericks 6 – Langley Leafs 0 (Final)
-LOCATION:The Rinks at Summit Centre West Rink
-DESCRIPTION:FSL 14U AA game #221. Stats: https://fslstats.com/14u-aa/games/2018023/
-END:VEVENT
-BEGIN:VEVENT
 UID:fsl-2018024@fslstats
 DTSTAMP:20261004T141500Z
 DTSTART:20261004T141500Z
@@ -201,6 +192,15 @@ DTEND:20261004T154500Z
 SUMMARY:14U AA: Calgary Glaciers 4 – Angels Pro Hockey 0 (Final)
 LOCATION:Canmore Recreation Centre Thelma Crowe
 DESCRIPTION:FSL 14U AA game #156. Stats: https://fslstats.com/14u-aa/games/2018024/
+END:VEVENT
+BEGIN:VEVENT
+UID:fsl-2018023@fslstats
+DTSTAMP:20261004T141500Z
+DTSTART:20261004T141500Z
+DTEND:20261004T154500Z
+SUMMARY:14U AA: Manitoba Mavericks 6 – Langley Leafs 0 (Final)
+LOCATION:The Rinks at Summit Centre West Rink
+DESCRIPTION:FSL 14U AA game #221. Stats: https://fslstats.com/14u-aa/games/2018023/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018030@fslstats

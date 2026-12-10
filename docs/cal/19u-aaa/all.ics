@@ -581,15 +581,6 @@ LOCATION:7 Chiefs Sportsplex & Jim Starlight Centre (2)
 DESCRIPTION:FSL 19U AAA game #764. Stats: https://fslstats.com/19u-aaa/games/2018737/
 END:VEVENT
 BEGIN:VEVENT
-UID:fsl-2018746@fslstats
-DTSTAMP:20261115T001500Z
-DTSTART:20261115T001500Z
-DTEND:20261115T014500Z
-SUMMARY:19U AAA: Sask Phantoms 2 – Jr. Ooks 5 (Final)
-LOCATION:7 Chiefs Sportsplex & Jim Starlight Centre (1)
-DESCRIPTION:FSL 19U AAA game #745. Stats: https://fslstats.com/19u-aaa/games/2018746/
-END:VEVENT
-BEGIN:VEVENT
 UID:fsl-2018725@fslstats
 DTSTAMP:20261115T001500Z
 DTSTART:20261115T001500Z
@@ -597,6 +588,15 @@ DTEND:20261115T014500Z
 SUMMARY:19U AAA: Purcell Collegiate- Gold 14 – Aurora Hockey Club 2 (Final)
 LOCATION:7 Chiefs Sportsplex & Jim Starlight Centre (2)
 DESCRIPTION:FSL 19U AAA game #689. Stats: https://fslstats.com/19u-aaa/games/2018725/
+END:VEVENT
+BEGIN:VEVENT
+UID:fsl-2018746@fslstats
+DTSTAMP:20261115T001500Z
+DTSTART:20261115T001500Z
+DTEND:20261115T014500Z
+SUMMARY:19U AAA: Sask Phantoms 2 – Jr. Ooks 5 (Final)
+LOCATION:7 Chiefs Sportsplex & Jim Starlight Centre (1)
+DESCRIPTION:FSL 19U AAA game #745. Stats: https://fslstats.com/19u-aaa/games/2018746/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2026997@fslstats
