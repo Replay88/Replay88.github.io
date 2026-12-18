@@ -329,15 +329,6 @@ LOCATION:Silent Ice Center - Hatch Co. Arena
 DESCRIPTION:FSL 14U AA game #152. Stats: https://fslstats.com/14u-aa/games/2018118/
 END:VEVENT
 BEGIN:VEVENT
-UID:fsl-2018139@fslstats
-DTSTAMP:20261030T220000Z
-DTSTART:20261030T220000Z
-DTEND:20261030T233000Z
-SUMMARY:14U AA: Langley Leafs 1 – Calgary Glaciers 8 (Final)
-LOCATION:Silent Ice Center - Hesco Arena
-DESCRIPTION:FSL 14U AA game #203. Stats: https://fslstats.com/14u-aa/games/2018139/
-END:VEVENT
-BEGIN:VEVENT
 UID:fsl-2018138@fslstats
 DTSTAMP:20261030T220000Z
 DTSTART:20261030T220000Z
@@ -345,6 +336,15 @@ DTEND:20261030T233000Z
 SUMMARY:14U AA: Vancouver Aeros 6 – Angels Pro Hockey 3 (Final)
 LOCATION:Silent Ice Center - Hatch Co. Arena
 DESCRIPTION:FSL 14U AA game #176. Stats: https://fslstats.com/14u-aa/games/2018138/
+END:VEVENT
+BEGIN:VEVENT
+UID:fsl-2018139@fslstats
+DTSTAMP:20261030T220000Z
+DTSTART:20261030T220000Z
+DTEND:20261030T233000Z
+SUMMARY:14U AA: Langley Leafs 1 – Calgary Glaciers 8 (Final)
+LOCATION:Silent Ice Center - Hesco Arena
+DESCRIPTION:FSL 14U AA game #203. Stats: https://fslstats.com/14u-aa/games/2018139/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018146@fslstats
