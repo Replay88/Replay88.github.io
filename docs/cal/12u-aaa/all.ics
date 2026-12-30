@@ -788,15 +788,6 @@ LOCATION:7 Chiefs Sportsplex & Jim Starlight Centre (2)
 DESCRIPTION:FSL 12U AAA game #43. Stats: https://fslstats.com/12u-aaa/games/2018907/
 END:VEVENT
 BEGIN:VEVENT
-UID:fsl-2105005@fslstats
-DTSTAMP:20270103T000000Z
-DTSTART:20270103T000000Z
-DTEND:20270103T013000Z
-SUMMARY:12U AAA: Langley Leafs at Vancouver Aeros
-LOCATION:Planet Ice - Delta - Canadian
-DESCRIPTION:FSL 12U AAA game #137. Stats: https://fslstats.com/12u-aaa/games/2105005/
-END:VEVENT
-BEGIN:VEVENT
 UID:fsl-2018911@fslstats
 DTSTAMP:20270103T200000Z
 DTSTART:20270103T200000Z
@@ -824,6 +815,15 @@ LOCATION:Great Plains Arena 2
 DESCRIPTION:FSL 12U AAA game #1. Stats: https://fslstats.com/12u-aaa/games/2104720/
 END:VEVENT
 BEGIN:VEVENT
+UID:fsl-2105005@fslstats
+DTSTAMP:20270109T151500Z
+DTSTART:20270109T151500Z
+DTEND:20270109T164500Z
+SUMMARY:12U AAA: Langley Leafs at Vancouver Aeros
+LOCATION:Langley Sportsplex - Westcoast Roller & Ice Hockey Ltd. Rink 1
+DESCRIPTION:FSL 12U AAA game #137. Stats: https://fslstats.com/12u-aaa/games/2105005/
+END:VEVENT
+BEGIN:VEVENT
 UID:fsl-2104731@fslstats
 DTSTAMP:20270109T161500Z
 DTSTART:20270109T161500Z
@@ -849,6 +849,15 @@ DTEND:20270110T183000Z
 SUMMARY:12U AAA: Angels Pro Hockey at Bow Valley Nationals
 LOCATION:Great Plains Arena 1
 DESCRIPTION:FSL 12U AAA game #3. Stats: https://fslstats.com/12u-aaa/games/2104750/
+END:VEVENT
+BEGIN:VEVENT
+UID:fsl-2105006@fslstats
+DTSTAMP:20270110T183000Z
+DTSTART:20270110T183000Z
+DTEND:20270110T200000Z
+SUMMARY:12U AAA: Vancouver Aeros at Langley Leafs
+LOCATION:Langley Sportsplex - Westcoast Roller & Ice Hockey Ltd. Rink 1
+DESCRIPTION:FSL 12U AAA game #140. Stats: https://fslstats.com/12u-aaa/games/2105006/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2104768@fslstats
@@ -1281,15 +1290,6 @@ DTEND:20270222T001500Z
 SUMMARY:12U AAA: Langley Leafs at Jr. Rustlers
 LOCATION:Planet Ice - Delta - Canadian
 DESCRIPTION:FSL 12U AAA game #121. Stats: https://fslstats.com/12u-aaa/games/2104995/
-END:VEVENT
-BEGIN:VEVENT
-UID:fsl-2105006@fslstats
-DTSTAMP:20270601T060000Z
-DTSTART:20270601T060000Z
-DTEND:20270601T073000Z
-SUMMARY:12U AAA: Vancouver Aeros at Langley Leafs
-LOCATION:TBA
-DESCRIPTION:FSL 12U AAA game #140. Stats: https://fslstats.com/12u-aaa/games/2105006/
 END:VEVENT
 BEGIN:VEVENT
 UID:fsl-2018701@fslstats
